@@ -1,0 +1,6932 @@
+[
+  {
+    "timestamp": "2025-09-23T13:48:00.470941",
+    "test_name": "Auth Endpoint",
+    "method": "POST",
+    "url": "/auth/register/",
+    "role": "ANONYMOUS",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:00.516937",
+    "test_name": "Auth Endpoint",
+    "method": "POST",
+    "url": "/auth/login/",
+    "role": "ANONYMOUS",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:00.562832",
+    "test_name": "Auth Endpoint",
+    "method": "POST",
+    "url": "/auth/logout/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:00.610975",
+    "test_name": "Auth Endpoint",
+    "method": "POST",
+    "url": "/auth/logout/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:00.656923",
+    "test_name": "Auth Endpoint",
+    "method": "POST",
+    "url": "/auth/logout/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:00.704009",
+    "test_name": "Auth Endpoint",
+    "method": "POST",
+    "url": "/auth/logout/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:00.749871",
+    "test_name": "Auth Endpoint",
+    "method": "GET",
+    "url": "/auth/profile/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:00.795982",
+    "test_name": "Auth Endpoint",
+    "method": "GET",
+    "url": "/auth/profile/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:00.843128",
+    "test_name": "Auth Endpoint",
+    "method": "GET",
+    "url": "/auth/profile/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:00.889949",
+    "test_name": "Auth Endpoint",
+    "method": "GET",
+    "url": "/auth/profile/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:00.937944",
+    "test_name": "Auth Endpoint",
+    "method": "PUT",
+    "url": "/auth/profile/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:00.983960",
+    "test_name": "Auth Endpoint",
+    "method": "PUT",
+    "url": "/auth/profile/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:01.030233",
+    "test_name": "Auth Endpoint",
+    "method": "PUT",
+    "url": "/auth/profile/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:01.075935",
+    "test_name": "Auth Endpoint",
+    "method": "PUT",
+    "url": "/auth/profile/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:01.124880",
+    "test_name": "Auth Endpoint",
+    "method": "POST",
+    "url": "/auth/token/refresh/",
+    "role": "ANONYMOUS",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:01.172143",
+    "test_name": "Auth Endpoint",
+    "method": "POST",
+    "url": "/auth/request-otp/",
+    "role": "ANONYMOUS",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:01.217938",
+    "test_name": "Auth Endpoint",
+    "method": "POST",
+    "url": "/auth/verify-otp/",
+    "role": "ANONYMOUS",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:01.264045",
+    "test_name": "Auth Endpoint",
+    "method": "POST",
+    "url": "/auth/create-user/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:01.310884",
+    "test_name": "Auth Endpoint",
+    "method": "POST",
+    "url": "/auth/create-user/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:01.357837",
+    "test_name": "Auth Endpoint",
+    "method": "POST",
+    "url": "/auth/create-user/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:01.405056",
+    "test_name": "Auth Endpoint",
+    "method": "POST",
+    "url": "/auth/create-user/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:01.450962",
+    "test_name": "Auth Endpoint",
+    "method": "GET",
+    "url": "/auth/my-permissions/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:01.498030",
+    "test_name": "Auth Endpoint",
+    "method": "GET",
+    "url": "/auth/my-permissions/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:01.544982",
+    "test_name": "Auth Endpoint",
+    "method": "GET",
+    "url": "/auth/my-permissions/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:01.592981",
+    "test_name": "Auth Endpoint",
+    "method": "GET",
+    "url": "/auth/my-permissions/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:01.641776",
+    "test_name": "Auth Endpoint",
+    "method": "POST",
+    "url": "/auth/check-permission/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:01.688802",
+    "test_name": "Auth Endpoint",
+    "method": "POST",
+    "url": "/auth/check-permission/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:01.733966",
+    "test_name": "Auth Endpoint",
+    "method": "POST",
+    "url": "/auth/check-permission/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:01.779898",
+    "test_name": "Auth Endpoint",
+    "method": "POST",
+    "url": "/auth/check-permission/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:01.825939",
+    "test_name": "Auth Endpoint",
+    "method": "GET",
+    "url": "/auth/user-permissions/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:01.872970",
+    "test_name": "Auth Endpoint",
+    "method": "GET",
+    "url": "/auth/user-permissions/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:01.920212",
+    "test_name": "Auth Endpoint",
+    "method": "GET",
+    "url": "/auth/user-permissions/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:01.965853",
+    "test_name": "Auth Endpoint",
+    "method": "GET",
+    "url": "/auth/user-permissions/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:02.011847",
+    "test_name": "Auth Endpoint",
+    "method": "GET",
+    "url": "/auth/available-permissions/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:02.059992",
+    "test_name": "Auth Endpoint",
+    "method": "GET",
+    "url": "/auth/available-permissions/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:02.106849",
+    "test_name": "Auth Endpoint",
+    "method": "GET",
+    "url": "/auth/available-permissions/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:02.152813",
+    "test_name": "Auth Endpoint",
+    "method": "GET",
+    "url": "/auth/available-permissions/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:02.198351",
+    "test_name": "Auth Endpoint",
+    "method": "POST",
+    "url": "/auth/assign-permission/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:02.244951",
+    "test_name": "Auth Endpoint",
+    "method": "POST",
+    "url": "/auth/assign-permission/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:02.291965",
+    "test_name": "Auth Endpoint",
+    "method": "POST",
+    "url": "/auth/assign-permission/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:02.339015",
+    "test_name": "Auth Endpoint",
+    "method": "POST",
+    "url": "/auth/assign-permission/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:02.385096",
+    "test_name": "Auth Endpoint",
+    "method": "GET",
+    "url": "/home-dashboard/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:02.430954",
+    "test_name": "Auth Endpoint",
+    "method": "GET",
+    "url": "/home-dashboard/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:02.476958",
+    "test_name": "Auth Endpoint",
+    "method": "GET",
+    "url": "/home-dashboard/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:02.523926",
+    "test_name": "Auth Endpoint",
+    "method": "GET",
+    "url": "/home-dashboard/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:02.569846",
+    "test_name": "ViewSet societies",
+    "method": "GET",
+    "url": "/societies/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:02.614957",
+    "test_name": "ViewSet societies Detail",
+    "method": "GET",
+    "url": "/societies/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:02.661845",
+    "test_name": "ViewSet societies",
+    "method": "GET",
+    "url": "/societies/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:02.707934",
+    "test_name": "ViewSet societies Detail",
+    "method": "GET",
+    "url": "/societies/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:02.754903",
+    "test_name": "ViewSet societies",
+    "method": "GET",
+    "url": "/societies/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:02.801882",
+    "test_name": "ViewSet societies Detail",
+    "method": "GET",
+    "url": "/societies/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:02.848040",
+    "test_name": "ViewSet societies",
+    "method": "GET",
+    "url": "/societies/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:02.899910",
+    "test_name": "ViewSet societies Detail",
+    "method": "GET",
+    "url": "/societies/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:02.947016",
+    "test_name": "ViewSet societies",
+    "method": "POST",
+    "url": "/societies/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:02.993925",
+    "test_name": "ViewSet societies",
+    "method": "POST",
+    "url": "/societies/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:03.041932",
+    "test_name": "ViewSet societies",
+    "method": "POST",
+    "url": "/societies/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:03.089932",
+    "test_name": "ViewSet societies",
+    "method": "POST",
+    "url": "/societies/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:03.135809",
+    "test_name": "ViewSet societies",
+    "method": "PUT",
+    "url": "/societies/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:03.180928",
+    "test_name": "ViewSet societies",
+    "method": "PUT",
+    "url": "/societies/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:03.227813",
+    "test_name": "ViewSet societies",
+    "method": "PUT",
+    "url": "/societies/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:03.273915",
+    "test_name": "ViewSet societies",
+    "method": "PUT",
+    "url": "/societies/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:03.320932",
+    "test_name": "ViewSet societies",
+    "method": "PATCH",
+    "url": "/societies/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:03.365975",
+    "test_name": "ViewSet societies",
+    "method": "PATCH",
+    "url": "/societies/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:03.410812",
+    "test_name": "ViewSet societies",
+    "method": "PATCH",
+    "url": "/societies/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:03.457914",
+    "test_name": "ViewSet societies",
+    "method": "PATCH",
+    "url": "/societies/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:03.504958",
+    "test_name": "ViewSet societies",
+    "method": "DELETE",
+    "url": "/societies/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:03.550954",
+    "test_name": "ViewSet societies",
+    "method": "DELETE",
+    "url": "/societies/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:03.597897",
+    "test_name": "ViewSet societies",
+    "method": "DELETE",
+    "url": "/societies/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:03.644163",
+    "test_name": "ViewSet societies",
+    "method": "DELETE",
+    "url": "/societies/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:03.691874",
+    "test_name": "ViewSet flats",
+    "method": "GET",
+    "url": "/flats/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:03.738004",
+    "test_name": "ViewSet flats Detail",
+    "method": "GET",
+    "url": "/flats/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:03.782975",
+    "test_name": "ViewSet flats",
+    "method": "GET",
+    "url": "/flats/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:03.828875",
+    "test_name": "ViewSet flats Detail",
+    "method": "GET",
+    "url": "/flats/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:03.874915",
+    "test_name": "ViewSet flats",
+    "method": "GET",
+    "url": "/flats/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:03.920928",
+    "test_name": "ViewSet flats Detail",
+    "method": "GET",
+    "url": "/flats/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:03.966201",
+    "test_name": "ViewSet flats",
+    "method": "GET",
+    "url": "/flats/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:04.012873",
+    "test_name": "ViewSet flats Detail",
+    "method": "GET",
+    "url": "/flats/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:04.060176",
+    "test_name": "ViewSet flats",
+    "method": "POST",
+    "url": "/flats/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:04.106907",
+    "test_name": "ViewSet flats",
+    "method": "POST",
+    "url": "/flats/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:04.153949",
+    "test_name": "ViewSet flats",
+    "method": "POST",
+    "url": "/flats/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:04.200014",
+    "test_name": "ViewSet flats",
+    "method": "POST",
+    "url": "/flats/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:04.245805",
+    "test_name": "ViewSet flats",
+    "method": "PUT",
+    "url": "/flats/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:04.292822",
+    "test_name": "ViewSet flats",
+    "method": "PUT",
+    "url": "/flats/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:04.339923",
+    "test_name": "ViewSet flats",
+    "method": "PUT",
+    "url": "/flats/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:04.385813",
+    "test_name": "ViewSet flats",
+    "method": "PUT",
+    "url": "/flats/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:04.430932",
+    "test_name": "ViewSet flats",
+    "method": "PATCH",
+    "url": "/flats/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:04.477827",
+    "test_name": "ViewSet flats",
+    "method": "PATCH",
+    "url": "/flats/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:04.524922",
+    "test_name": "ViewSet flats",
+    "method": "PATCH",
+    "url": "/flats/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:04.571980",
+    "test_name": "ViewSet flats",
+    "method": "PATCH",
+    "url": "/flats/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:04.616996",
+    "test_name": "ViewSet flats",
+    "method": "DELETE",
+    "url": "/flats/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:04.662981",
+    "test_name": "ViewSet flats",
+    "method": "DELETE",
+    "url": "/flats/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:04.710035",
+    "test_name": "ViewSet flats",
+    "method": "DELETE",
+    "url": "/flats/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:04.756936",
+    "test_name": "ViewSet flats",
+    "method": "DELETE",
+    "url": "/flats/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:04.803975",
+    "test_name": "ViewSet vehicles",
+    "method": "GET",
+    "url": "/vehicles/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:04.849958",
+    "test_name": "ViewSet vehicles Detail",
+    "method": "GET",
+    "url": "/vehicles/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:04.896037",
+    "test_name": "ViewSet vehicles",
+    "method": "GET",
+    "url": "/vehicles/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:04.943914",
+    "test_name": "ViewSet vehicles Detail",
+    "method": "GET",
+    "url": "/vehicles/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:04.990937",
+    "test_name": "ViewSet vehicles",
+    "method": "GET",
+    "url": "/vehicles/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:05.037925",
+    "test_name": "ViewSet vehicles Detail",
+    "method": "GET",
+    "url": "/vehicles/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:05.083038",
+    "test_name": "ViewSet vehicles",
+    "method": "GET",
+    "url": "/vehicles/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:05.128912",
+    "test_name": "ViewSet vehicles Detail",
+    "method": "GET",
+    "url": "/vehicles/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:05.175935",
+    "test_name": "ViewSet vehicles",
+    "method": "POST",
+    "url": "/vehicles/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:05.221935",
+    "test_name": "ViewSet vehicles",
+    "method": "POST",
+    "url": "/vehicles/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:05.267005",
+    "test_name": "ViewSet vehicles",
+    "method": "POST",
+    "url": "/vehicles/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:05.314014",
+    "test_name": "ViewSet vehicles",
+    "method": "POST",
+    "url": "/vehicles/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:05.361806",
+    "test_name": "ViewSet vehicles",
+    "method": "PUT",
+    "url": "/vehicles/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:05.408903",
+    "test_name": "ViewSet vehicles",
+    "method": "PUT",
+    "url": "/vehicles/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:05.456958",
+    "test_name": "ViewSet vehicles",
+    "method": "PUT",
+    "url": "/vehicles/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:05.503783",
+    "test_name": "ViewSet vehicles",
+    "method": "PUT",
+    "url": "/vehicles/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:05.548974",
+    "test_name": "ViewSet vehicles",
+    "method": "PATCH",
+    "url": "/vehicles/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:05.594954",
+    "test_name": "ViewSet vehicles",
+    "method": "PATCH",
+    "url": "/vehicles/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:05.641926",
+    "test_name": "ViewSet vehicles",
+    "method": "PATCH",
+    "url": "/vehicles/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:05.687912",
+    "test_name": "ViewSet vehicles",
+    "method": "PATCH",
+    "url": "/vehicles/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:05.733956",
+    "test_name": "ViewSet vehicles",
+    "method": "DELETE",
+    "url": "/vehicles/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:05.779985",
+    "test_name": "ViewSet vehicles",
+    "method": "DELETE",
+    "url": "/vehicles/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:05.825968",
+    "test_name": "ViewSet vehicles",
+    "method": "DELETE",
+    "url": "/vehicles/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:05.873012",
+    "test_name": "ViewSet vehicles",
+    "method": "DELETE",
+    "url": "/vehicles/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:05.920145",
+    "test_name": "ViewSet maintenance-bills",
+    "method": "GET",
+    "url": "/maintenance-bills/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:05.966034",
+    "test_name": "ViewSet maintenance-bills Detail",
+    "method": "GET",
+    "url": "/maintenance-bills/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:06.012908",
+    "test_name": "ViewSet maintenance-bills",
+    "method": "GET",
+    "url": "/maintenance-bills/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:06.058829",
+    "test_name": "ViewSet maintenance-bills Detail",
+    "method": "GET",
+    "url": "/maintenance-bills/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:06.105836",
+    "test_name": "ViewSet maintenance-bills",
+    "method": "GET",
+    "url": "/maintenance-bills/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:06.151966",
+    "test_name": "ViewSet maintenance-bills Detail",
+    "method": "GET",
+    "url": "/maintenance-bills/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:06.198977",
+    "test_name": "ViewSet maintenance-bills",
+    "method": "GET",
+    "url": "/maintenance-bills/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:06.245849",
+    "test_name": "ViewSet maintenance-bills Detail",
+    "method": "GET",
+    "url": "/maintenance-bills/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:06.291933",
+    "test_name": "ViewSet maintenance-bills",
+    "method": "POST",
+    "url": "/maintenance-bills/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:06.339929",
+    "test_name": "ViewSet maintenance-bills",
+    "method": "POST",
+    "url": "/maintenance-bills/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:06.385806",
+    "test_name": "ViewSet maintenance-bills",
+    "method": "POST",
+    "url": "/maintenance-bills/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:06.430870",
+    "test_name": "ViewSet maintenance-bills",
+    "method": "POST",
+    "url": "/maintenance-bills/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:06.477160",
+    "test_name": "ViewSet maintenance-bills",
+    "method": "PUT",
+    "url": "/maintenance-bills/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:06.523941",
+    "test_name": "ViewSet maintenance-bills",
+    "method": "PUT",
+    "url": "/maintenance-bills/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:06.569929",
+    "test_name": "ViewSet maintenance-bills",
+    "method": "PUT",
+    "url": "/maintenance-bills/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:06.616091",
+    "test_name": "ViewSet maintenance-bills",
+    "method": "PUT",
+    "url": "/maintenance-bills/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:06.661832",
+    "test_name": "ViewSet maintenance-bills",
+    "method": "PATCH",
+    "url": "/maintenance-bills/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:06.707940",
+    "test_name": "ViewSet maintenance-bills",
+    "method": "PATCH",
+    "url": "/maintenance-bills/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:06.755921",
+    "test_name": "ViewSet maintenance-bills",
+    "method": "PATCH",
+    "url": "/maintenance-bills/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:06.800833",
+    "test_name": "ViewSet maintenance-bills",
+    "method": "PATCH",
+    "url": "/maintenance-bills/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:06.847890",
+    "test_name": "ViewSet maintenance-bills",
+    "method": "DELETE",
+    "url": "/maintenance-bills/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:06.894844",
+    "test_name": "ViewSet maintenance-bills",
+    "method": "DELETE",
+    "url": "/maintenance-bills/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:06.941842",
+    "test_name": "ViewSet maintenance-bills",
+    "method": "DELETE",
+    "url": "/maintenance-bills/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:06.989153",
+    "test_name": "ViewSet maintenance-bills",
+    "method": "DELETE",
+    "url": "/maintenance-bills/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:07.035950",
+    "test_name": "ViewSet common-expenses",
+    "method": "GET",
+    "url": "/common-expenses/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:07.081959",
+    "test_name": "ViewSet common-expenses Detail",
+    "method": "GET",
+    "url": "/common-expenses/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:07.128112",
+    "test_name": "ViewSet common-expenses",
+    "method": "GET",
+    "url": "/common-expenses/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:07.174916",
+    "test_name": "ViewSet common-expenses Detail",
+    "method": "GET",
+    "url": "/common-expenses/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:07.220920",
+    "test_name": "ViewSet common-expenses",
+    "method": "GET",
+    "url": "/common-expenses/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:07.265831",
+    "test_name": "ViewSet common-expenses Detail",
+    "method": "GET",
+    "url": "/common-expenses/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:07.314006",
+    "test_name": "ViewSet common-expenses",
+    "method": "GET",
+    "url": "/common-expenses/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:07.362967",
+    "test_name": "ViewSet common-expenses Detail",
+    "method": "GET",
+    "url": "/common-expenses/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:07.411274",
+    "test_name": "ViewSet common-expenses",
+    "method": "POST",
+    "url": "/common-expenses/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:07.457943",
+    "test_name": "ViewSet common-expenses",
+    "method": "POST",
+    "url": "/common-expenses/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:07.504799",
+    "test_name": "ViewSet common-expenses",
+    "method": "POST",
+    "url": "/common-expenses/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:07.551017",
+    "test_name": "ViewSet common-expenses",
+    "method": "POST",
+    "url": "/common-expenses/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:07.597795",
+    "test_name": "ViewSet common-expenses",
+    "method": "PUT",
+    "url": "/common-expenses/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:07.644949",
+    "test_name": "ViewSet common-expenses",
+    "method": "PUT",
+    "url": "/common-expenses/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:07.692895",
+    "test_name": "ViewSet common-expenses",
+    "method": "PUT",
+    "url": "/common-expenses/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:07.740879",
+    "test_name": "ViewSet common-expenses",
+    "method": "PUT",
+    "url": "/common-expenses/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:07.788920",
+    "test_name": "ViewSet common-expenses",
+    "method": "PATCH",
+    "url": "/common-expenses/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:07.838284",
+    "test_name": "ViewSet common-expenses",
+    "method": "PATCH",
+    "url": "/common-expenses/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:07.888853",
+    "test_name": "ViewSet common-expenses",
+    "method": "PATCH",
+    "url": "/common-expenses/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:07.934961",
+    "test_name": "ViewSet common-expenses",
+    "method": "PATCH",
+    "url": "/common-expenses/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:07.980973",
+    "test_name": "ViewSet common-expenses",
+    "method": "DELETE",
+    "url": "/common-expenses/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:08.027225",
+    "test_name": "ViewSet common-expenses",
+    "method": "DELETE",
+    "url": "/common-expenses/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:08.073901",
+    "test_name": "ViewSet common-expenses",
+    "method": "DELETE",
+    "url": "/common-expenses/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:08.120794",
+    "test_name": "ViewSet common-expenses",
+    "method": "DELETE",
+    "url": "/common-expenses/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:08.165862",
+    "test_name": "ViewSet expense-splits",
+    "method": "GET",
+    "url": "/expense-splits/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:08.212909",
+    "test_name": "ViewSet expense-splits Detail",
+    "method": "GET",
+    "url": "/expense-splits/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:08.258794",
+    "test_name": "ViewSet expense-splits",
+    "method": "GET",
+    "url": "/expense-splits/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:08.305020",
+    "test_name": "ViewSet expense-splits Detail",
+    "method": "GET",
+    "url": "/expense-splits/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:08.350000",
+    "test_name": "ViewSet expense-splits",
+    "method": "GET",
+    "url": "/expense-splits/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:08.396069",
+    "test_name": "ViewSet expense-splits Detail",
+    "method": "GET",
+    "url": "/expense-splits/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:08.443165",
+    "test_name": "ViewSet expense-splits",
+    "method": "GET",
+    "url": "/expense-splits/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:08.490794",
+    "test_name": "ViewSet expense-splits Detail",
+    "method": "GET",
+    "url": "/expense-splits/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:08.537976",
+    "test_name": "ViewSet expense-splits",
+    "method": "POST",
+    "url": "/expense-splits/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:08.583982",
+    "test_name": "ViewSet expense-splits",
+    "method": "POST",
+    "url": "/expense-splits/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:08.630914",
+    "test_name": "ViewSet expense-splits",
+    "method": "POST",
+    "url": "/expense-splits/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:08.678105",
+    "test_name": "ViewSet expense-splits",
+    "method": "POST",
+    "url": "/expense-splits/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:08.724948",
+    "test_name": "ViewSet expense-splits",
+    "method": "PUT",
+    "url": "/expense-splits/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:08.772875",
+    "test_name": "ViewSet expense-splits",
+    "method": "PUT",
+    "url": "/expense-splits/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:08.819844",
+    "test_name": "ViewSet expense-splits",
+    "method": "PUT",
+    "url": "/expense-splits/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:08.865984",
+    "test_name": "ViewSet expense-splits",
+    "method": "PUT",
+    "url": "/expense-splits/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:08.913190",
+    "test_name": "ViewSet expense-splits",
+    "method": "PATCH",
+    "url": "/expense-splits/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:08.958989",
+    "test_name": "ViewSet expense-splits",
+    "method": "PATCH",
+    "url": "/expense-splits/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:09.005908",
+    "test_name": "ViewSet expense-splits",
+    "method": "PATCH",
+    "url": "/expense-splits/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:09.051874",
+    "test_name": "ViewSet expense-splits",
+    "method": "PATCH",
+    "url": "/expense-splits/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:09.097083",
+    "test_name": "ViewSet expense-splits",
+    "method": "DELETE",
+    "url": "/expense-splits/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:09.142934",
+    "test_name": "ViewSet expense-splits",
+    "method": "DELETE",
+    "url": "/expense-splits/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:09.190939",
+    "test_name": "ViewSet expense-splits",
+    "method": "DELETE",
+    "url": "/expense-splits/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:09.237876",
+    "test_name": "ViewSet expense-splits",
+    "method": "DELETE",
+    "url": "/expense-splits/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:09.282888",
+    "test_name": "ViewSet notices",
+    "method": "GET",
+    "url": "/notices/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:09.329166",
+    "test_name": "ViewSet notices Detail",
+    "method": "GET",
+    "url": "/notices/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:09.377978",
+    "test_name": "ViewSet notices",
+    "method": "GET",
+    "url": "/notices/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:09.424808",
+    "test_name": "ViewSet notices Detail",
+    "method": "GET",
+    "url": "/notices/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:09.471935",
+    "test_name": "ViewSet notices",
+    "method": "GET",
+    "url": "/notices/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:09.517925",
+    "test_name": "ViewSet notices Detail",
+    "method": "GET",
+    "url": "/notices/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:09.562807",
+    "test_name": "ViewSet notices",
+    "method": "GET",
+    "url": "/notices/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:09.610213",
+    "test_name": "ViewSet notices Detail",
+    "method": "GET",
+    "url": "/notices/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:09.657906",
+    "test_name": "ViewSet notices",
+    "method": "POST",
+    "url": "/notices/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:09.704989",
+    "test_name": "ViewSet notices",
+    "method": "POST",
+    "url": "/notices/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:09.750977",
+    "test_name": "ViewSet notices",
+    "method": "POST",
+    "url": "/notices/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:09.797027",
+    "test_name": "ViewSet notices",
+    "method": "POST",
+    "url": "/notices/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:09.844938",
+    "test_name": "ViewSet notices",
+    "method": "PUT",
+    "url": "/notices/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:09.891789",
+    "test_name": "ViewSet notices",
+    "method": "PUT",
+    "url": "/notices/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:09.937975",
+    "test_name": "ViewSet notices",
+    "method": "PUT",
+    "url": "/notices/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:09.983184",
+    "test_name": "ViewSet notices",
+    "method": "PUT",
+    "url": "/notices/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:10.028847",
+    "test_name": "ViewSet notices",
+    "method": "PATCH",
+    "url": "/notices/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:10.074972",
+    "test_name": "ViewSet notices",
+    "method": "PATCH",
+    "url": "/notices/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:10.121892",
+    "test_name": "ViewSet notices",
+    "method": "PATCH",
+    "url": "/notices/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:10.168817",
+    "test_name": "ViewSet notices",
+    "method": "PATCH",
+    "url": "/notices/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:10.214984",
+    "test_name": "ViewSet notices",
+    "method": "DELETE",
+    "url": "/notices/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:10.261886",
+    "test_name": "ViewSet notices",
+    "method": "DELETE",
+    "url": "/notices/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:10.307935",
+    "test_name": "ViewSet notices",
+    "method": "DELETE",
+    "url": "/notices/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:10.353926",
+    "test_name": "ViewSet notices",
+    "method": "DELETE",
+    "url": "/notices/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:10.399928",
+    "test_name": "ViewSet amenities",
+    "method": "GET",
+    "url": "/amenities/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:10.444821",
+    "test_name": "ViewSet amenities Detail",
+    "method": "GET",
+    "url": "/amenities/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:10.491943",
+    "test_name": "ViewSet amenities",
+    "method": "GET",
+    "url": "/amenities/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:10.538824",
+    "test_name": "ViewSet amenities Detail",
+    "method": "GET",
+    "url": "/amenities/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:10.584860",
+    "test_name": "ViewSet amenities",
+    "method": "GET",
+    "url": "/amenities/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:10.630171",
+    "test_name": "ViewSet amenities Detail",
+    "method": "GET",
+    "url": "/amenities/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:10.675956",
+    "test_name": "ViewSet amenities",
+    "method": "GET",
+    "url": "/amenities/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:10.723793",
+    "test_name": "ViewSet amenities Detail",
+    "method": "GET",
+    "url": "/amenities/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:10.776039",
+    "test_name": "ViewSet amenities",
+    "method": "POST",
+    "url": "/amenities/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:10.823860",
+    "test_name": "ViewSet amenities",
+    "method": "POST",
+    "url": "/amenities/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:10.869776",
+    "test_name": "ViewSet amenities",
+    "method": "POST",
+    "url": "/amenities/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:10.915083",
+    "test_name": "ViewSet amenities",
+    "method": "POST",
+    "url": "/amenities/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:10.960927",
+    "test_name": "ViewSet amenities",
+    "method": "PUT",
+    "url": "/amenities/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:11.007949",
+    "test_name": "ViewSet amenities",
+    "method": "PUT",
+    "url": "/amenities/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:11.055930",
+    "test_name": "ViewSet amenities",
+    "method": "PUT",
+    "url": "/amenities/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:11.102896",
+    "test_name": "ViewSet amenities",
+    "method": "PUT",
+    "url": "/amenities/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:11.148821",
+    "test_name": "ViewSet amenities",
+    "method": "PATCH",
+    "url": "/amenities/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:11.195971",
+    "test_name": "ViewSet amenities",
+    "method": "PATCH",
+    "url": "/amenities/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:11.241864",
+    "test_name": "ViewSet amenities",
+    "method": "PATCH",
+    "url": "/amenities/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:11.289854",
+    "test_name": "ViewSet amenities",
+    "method": "PATCH",
+    "url": "/amenities/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:11.336823",
+    "test_name": "ViewSet amenities",
+    "method": "DELETE",
+    "url": "/amenities/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:11.383902",
+    "test_name": "ViewSet amenities",
+    "method": "DELETE",
+    "url": "/amenities/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:11.430016",
+    "test_name": "ViewSet amenities",
+    "method": "DELETE",
+    "url": "/amenities/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:11.477185",
+    "test_name": "ViewSet amenities",
+    "method": "DELETE",
+    "url": "/amenities/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:11.522942",
+    "test_name": "ViewSet amenity-bookings",
+    "method": "GET",
+    "url": "/amenity-bookings/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:11.569879",
+    "test_name": "ViewSet amenity-bookings Detail",
+    "method": "GET",
+    "url": "/amenity-bookings/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:11.615830",
+    "test_name": "ViewSet amenity-bookings",
+    "method": "GET",
+    "url": "/amenity-bookings/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:11.661810",
+    "test_name": "ViewSet amenity-bookings Detail",
+    "method": "GET",
+    "url": "/amenity-bookings/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:11.708347",
+    "test_name": "ViewSet amenity-bookings",
+    "method": "GET",
+    "url": "/amenity-bookings/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:11.754899",
+    "test_name": "ViewSet amenity-bookings Detail",
+    "method": "GET",
+    "url": "/amenity-bookings/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:11.802908",
+    "test_name": "ViewSet amenity-bookings",
+    "method": "GET",
+    "url": "/amenity-bookings/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:11.849518",
+    "test_name": "ViewSet amenity-bookings Detail",
+    "method": "GET",
+    "url": "/amenity-bookings/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:11.896135",
+    "test_name": "ViewSet amenity-bookings",
+    "method": "POST",
+    "url": "/amenity-bookings/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:11.941813",
+    "test_name": "ViewSet amenity-bookings",
+    "method": "POST",
+    "url": "/amenity-bookings/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:11.988898",
+    "test_name": "ViewSet amenity-bookings",
+    "method": "POST",
+    "url": "/amenity-bookings/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:12.036815",
+    "test_name": "ViewSet amenity-bookings",
+    "method": "POST",
+    "url": "/amenity-bookings/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:12.083848",
+    "test_name": "ViewSet amenity-bookings",
+    "method": "PUT",
+    "url": "/amenity-bookings/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:12.129976",
+    "test_name": "ViewSet amenity-bookings",
+    "method": "PUT",
+    "url": "/amenity-bookings/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:12.175897",
+    "test_name": "ViewSet amenity-bookings",
+    "method": "PUT",
+    "url": "/amenity-bookings/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:12.223842",
+    "test_name": "ViewSet amenity-bookings",
+    "method": "PUT",
+    "url": "/amenity-bookings/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:12.269951",
+    "test_name": "ViewSet amenity-bookings",
+    "method": "PATCH",
+    "url": "/amenity-bookings/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:12.317624",
+    "test_name": "ViewSet amenity-bookings",
+    "method": "PATCH",
+    "url": "/amenity-bookings/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:12.364895",
+    "test_name": "ViewSet amenity-bookings",
+    "method": "PATCH",
+    "url": "/amenity-bookings/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:12.410919",
+    "test_name": "ViewSet amenity-bookings",
+    "method": "PATCH",
+    "url": "/amenity-bookings/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:12.457926",
+    "test_name": "ViewSet amenity-bookings",
+    "method": "DELETE",
+    "url": "/amenity-bookings/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:12.505862",
+    "test_name": "ViewSet amenity-bookings",
+    "method": "DELETE",
+    "url": "/amenity-bookings/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:12.551086",
+    "test_name": "ViewSet amenity-bookings",
+    "method": "DELETE",
+    "url": "/amenity-bookings/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:12.596983",
+    "test_name": "ViewSet amenity-bookings",
+    "method": "DELETE",
+    "url": "/amenity-bookings/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:12.645567",
+    "test_name": "ViewSet visitors",
+    "method": "GET",
+    "url": "/visitors/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:12.699140",
+    "test_name": "ViewSet visitors Detail",
+    "method": "GET",
+    "url": "/visitors/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:12.746983",
+    "test_name": "ViewSet visitors",
+    "method": "GET",
+    "url": "/visitors/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:12.793399",
+    "test_name": "ViewSet visitors Detail",
+    "method": "GET",
+    "url": "/visitors/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:12.840906",
+    "test_name": "ViewSet visitors",
+    "method": "GET",
+    "url": "/visitors/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:12.887971",
+    "test_name": "ViewSet visitors Detail",
+    "method": "GET",
+    "url": "/visitors/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:12.935035",
+    "test_name": "ViewSet visitors",
+    "method": "GET",
+    "url": "/visitors/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:12.981915",
+    "test_name": "ViewSet visitors Detail",
+    "method": "GET",
+    "url": "/visitors/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:13.027825",
+    "test_name": "ViewSet visitors",
+    "method": "POST",
+    "url": "/visitors/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:13.073925",
+    "test_name": "ViewSet visitors",
+    "method": "POST",
+    "url": "/visitors/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:13.119926",
+    "test_name": "ViewSet visitors",
+    "method": "POST",
+    "url": "/visitors/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:13.165040",
+    "test_name": "ViewSet visitors",
+    "method": "POST",
+    "url": "/visitors/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:13.210817",
+    "test_name": "ViewSet visitors",
+    "method": "PUT",
+    "url": "/visitors/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:13.256937",
+    "test_name": "ViewSet visitors",
+    "method": "PUT",
+    "url": "/visitors/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:13.303944",
+    "test_name": "ViewSet visitors",
+    "method": "PUT",
+    "url": "/visitors/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:13.348849",
+    "test_name": "ViewSet visitors",
+    "method": "PUT",
+    "url": "/visitors/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:13.394834",
+    "test_name": "ViewSet visitors",
+    "method": "PATCH",
+    "url": "/visitors/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:13.443113",
+    "test_name": "ViewSet visitors",
+    "method": "PATCH",
+    "url": "/visitors/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:13.490907",
+    "test_name": "ViewSet visitors",
+    "method": "PATCH",
+    "url": "/visitors/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:13.536921",
+    "test_name": "ViewSet visitors",
+    "method": "PATCH",
+    "url": "/visitors/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:13.581885",
+    "test_name": "ViewSet visitors",
+    "method": "DELETE",
+    "url": "/visitors/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:13.627968",
+    "test_name": "ViewSet visitors",
+    "method": "DELETE",
+    "url": "/visitors/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:13.675926",
+    "test_name": "ViewSet visitors",
+    "method": "DELETE",
+    "url": "/visitors/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:13.722915",
+    "test_name": "ViewSet visitors",
+    "method": "DELETE",
+    "url": "/visitors/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:13.769023",
+    "test_name": "ViewSet complaints",
+    "method": "GET",
+    "url": "/complaints/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:13.814983",
+    "test_name": "ViewSet complaints Detail",
+    "method": "GET",
+    "url": "/complaints/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:13.861850",
+    "test_name": "ViewSet complaints",
+    "method": "GET",
+    "url": "/complaints/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:13.909973",
+    "test_name": "ViewSet complaints Detail",
+    "method": "GET",
+    "url": "/complaints/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:13.956934",
+    "test_name": "ViewSet complaints",
+    "method": "GET",
+    "url": "/complaints/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:14.002820",
+    "test_name": "ViewSet complaints Detail",
+    "method": "GET",
+    "url": "/complaints/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:14.047949",
+    "test_name": "ViewSet complaints",
+    "method": "GET",
+    "url": "/complaints/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:14.094995",
+    "test_name": "ViewSet complaints Detail",
+    "method": "GET",
+    "url": "/complaints/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:14.144911",
+    "test_name": "ViewSet complaints",
+    "method": "POST",
+    "url": "/complaints/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:14.191822",
+    "test_name": "ViewSet complaints",
+    "method": "POST",
+    "url": "/complaints/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:14.239361",
+    "test_name": "ViewSet complaints",
+    "method": "POST",
+    "url": "/complaints/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:14.286927",
+    "test_name": "ViewSet complaints",
+    "method": "POST",
+    "url": "/complaints/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:14.333208",
+    "test_name": "ViewSet complaints",
+    "method": "PUT",
+    "url": "/complaints/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:14.378871",
+    "test_name": "ViewSet complaints",
+    "method": "PUT",
+    "url": "/complaints/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:14.424946",
+    "test_name": "ViewSet complaints",
+    "method": "PUT",
+    "url": "/complaints/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:14.471998",
+    "test_name": "ViewSet complaints",
+    "method": "PUT",
+    "url": "/complaints/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:14.518856",
+    "test_name": "ViewSet complaints",
+    "method": "PATCH",
+    "url": "/complaints/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:14.563928",
+    "test_name": "ViewSet complaints",
+    "method": "PATCH",
+    "url": "/complaints/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:14.609916",
+    "test_name": "ViewSet complaints",
+    "method": "PATCH",
+    "url": "/complaints/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:14.656998",
+    "test_name": "ViewSet complaints",
+    "method": "PATCH",
+    "url": "/complaints/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:14.703905",
+    "test_name": "ViewSet complaints",
+    "method": "DELETE",
+    "url": "/complaints/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:14.750158",
+    "test_name": "ViewSet complaints",
+    "method": "DELETE",
+    "url": "/complaints/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:14.796922",
+    "test_name": "ViewSet complaints",
+    "method": "DELETE",
+    "url": "/complaints/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:14.844277",
+    "test_name": "ViewSet complaints",
+    "method": "DELETE",
+    "url": "/complaints/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:14.890901",
+    "test_name": "ViewSet marketplace",
+    "method": "GET",
+    "url": "/marketplace/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:14.938999",
+    "test_name": "ViewSet marketplace Detail",
+    "method": "GET",
+    "url": "/marketplace/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:14.985909",
+    "test_name": "ViewSet marketplace",
+    "method": "GET",
+    "url": "/marketplace/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:15.030916",
+    "test_name": "ViewSet marketplace Detail",
+    "method": "GET",
+    "url": "/marketplace/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:15.078173",
+    "test_name": "ViewSet marketplace",
+    "method": "GET",
+    "url": "/marketplace/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:15.124933",
+    "test_name": "ViewSet marketplace Detail",
+    "method": "GET",
+    "url": "/marketplace/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:15.171922",
+    "test_name": "ViewSet marketplace",
+    "method": "GET",
+    "url": "/marketplace/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:15.217192",
+    "test_name": "ViewSet marketplace Detail",
+    "method": "GET",
+    "url": "/marketplace/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:15.262863",
+    "test_name": "ViewSet marketplace",
+    "method": "POST",
+    "url": "/marketplace/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:15.308912",
+    "test_name": "ViewSet marketplace",
+    "method": "POST",
+    "url": "/marketplace/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:15.355988",
+    "test_name": "ViewSet marketplace",
+    "method": "POST",
+    "url": "/marketplace/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:15.401911",
+    "test_name": "ViewSet marketplace",
+    "method": "POST",
+    "url": "/marketplace/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:15.446979",
+    "test_name": "ViewSet marketplace",
+    "method": "PUT",
+    "url": "/marketplace/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:15.492919",
+    "test_name": "ViewSet marketplace",
+    "method": "PUT",
+    "url": "/marketplace/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:15.540958",
+    "test_name": "ViewSet marketplace",
+    "method": "PUT",
+    "url": "/marketplace/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:15.586838",
+    "test_name": "ViewSet marketplace",
+    "method": "PUT",
+    "url": "/marketplace/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:15.631912",
+    "test_name": "ViewSet marketplace",
+    "method": "PATCH",
+    "url": "/marketplace/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:15.678136",
+    "test_name": "ViewSet marketplace",
+    "method": "PATCH",
+    "url": "/marketplace/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:15.724934",
+    "test_name": "ViewSet marketplace",
+    "method": "PATCH",
+    "url": "/marketplace/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:15.772943",
+    "test_name": "ViewSet marketplace",
+    "method": "PATCH",
+    "url": "/marketplace/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:15.818918",
+    "test_name": "ViewSet marketplace",
+    "method": "DELETE",
+    "url": "/marketplace/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:15.866106",
+    "test_name": "ViewSet marketplace",
+    "method": "DELETE",
+    "url": "/marketplace/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:15.911933",
+    "test_name": "ViewSet marketplace",
+    "method": "DELETE",
+    "url": "/marketplace/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:15.959924",
+    "test_name": "ViewSet marketplace",
+    "method": "DELETE",
+    "url": "/marketplace/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:16.007861",
+    "test_name": "ViewSet jobs",
+    "method": "GET",
+    "url": "/jobs/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:16.055872",
+    "test_name": "ViewSet jobs Detail",
+    "method": "GET",
+    "url": "/jobs/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:16.101134",
+    "test_name": "ViewSet jobs",
+    "method": "GET",
+    "url": "/jobs/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:16.146935",
+    "test_name": "ViewSet jobs Detail",
+    "method": "GET",
+    "url": "/jobs/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:16.193929",
+    "test_name": "ViewSet jobs",
+    "method": "GET",
+    "url": "/jobs/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:16.241006",
+    "test_name": "ViewSet jobs Detail",
+    "method": "GET",
+    "url": "/jobs/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:16.286963",
+    "test_name": "ViewSet jobs",
+    "method": "GET",
+    "url": "/jobs/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:16.331848",
+    "test_name": "ViewSet jobs Detail",
+    "method": "GET",
+    "url": "/jobs/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:16.378207",
+    "test_name": "ViewSet jobs",
+    "method": "POST",
+    "url": "/jobs/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:16.424929",
+    "test_name": "ViewSet jobs",
+    "method": "POST",
+    "url": "/jobs/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:16.470979",
+    "test_name": "ViewSet jobs",
+    "method": "POST",
+    "url": "/jobs/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:16.516953",
+    "test_name": "ViewSet jobs",
+    "method": "POST",
+    "url": "/jobs/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:16.562876",
+    "test_name": "ViewSet jobs",
+    "method": "PUT",
+    "url": "/jobs/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:16.609944",
+    "test_name": "ViewSet jobs",
+    "method": "PUT",
+    "url": "/jobs/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:16.657966",
+    "test_name": "ViewSet jobs",
+    "method": "PUT",
+    "url": "/jobs/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:16.704950",
+    "test_name": "ViewSet jobs",
+    "method": "PUT",
+    "url": "/jobs/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:16.752166",
+    "test_name": "ViewSet jobs",
+    "method": "PATCH",
+    "url": "/jobs/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:16.801857",
+    "test_name": "ViewSet jobs",
+    "method": "PATCH",
+    "url": "/jobs/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:16.848027",
+    "test_name": "ViewSet jobs",
+    "method": "PATCH",
+    "url": "/jobs/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:16.897023",
+    "test_name": "ViewSet jobs",
+    "method": "PATCH",
+    "url": "/jobs/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:16.945943",
+    "test_name": "ViewSet jobs",
+    "method": "DELETE",
+    "url": "/jobs/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:16.993021",
+    "test_name": "ViewSet jobs",
+    "method": "DELETE",
+    "url": "/jobs/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:17.039807",
+    "test_name": "ViewSet jobs",
+    "method": "DELETE",
+    "url": "/jobs/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:17.088088",
+    "test_name": "ViewSet jobs",
+    "method": "DELETE",
+    "url": "/jobs/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:17.134906",
+    "test_name": "ViewSet ad-banners",
+    "method": "GET",
+    "url": "/ad-banners/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:17.180834",
+    "test_name": "ViewSet ad-banners Detail",
+    "method": "GET",
+    "url": "/ad-banners/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:17.226930",
+    "test_name": "ViewSet ad-banners",
+    "method": "GET",
+    "url": "/ad-banners/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:17.274994",
+    "test_name": "ViewSet ad-banners Detail",
+    "method": "GET",
+    "url": "/ad-banners/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:17.320926",
+    "test_name": "ViewSet ad-banners",
+    "method": "GET",
+    "url": "/ad-banners/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:17.365856",
+    "test_name": "ViewSet ad-banners Detail",
+    "method": "GET",
+    "url": "/ad-banners/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:17.411904",
+    "test_name": "ViewSet ad-banners",
+    "method": "GET",
+    "url": "/ad-banners/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:17.459976",
+    "test_name": "ViewSet ad-banners Detail",
+    "method": "GET",
+    "url": "/ad-banners/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:17.507945",
+    "test_name": "ViewSet ad-banners",
+    "method": "POST",
+    "url": "/ad-banners/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:17.553922",
+    "test_name": "ViewSet ad-banners",
+    "method": "POST",
+    "url": "/ad-banners/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:17.600185",
+    "test_name": "ViewSet ad-banners",
+    "method": "POST",
+    "url": "/ad-banners/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:17.645952",
+    "test_name": "ViewSet ad-banners",
+    "method": "POST",
+    "url": "/ad-banners/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:17.693028",
+    "test_name": "ViewSet ad-banners",
+    "method": "PUT",
+    "url": "/ad-banners/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:17.740010",
+    "test_name": "ViewSet ad-banners",
+    "method": "PUT",
+    "url": "/ad-banners/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:17.786996",
+    "test_name": "ViewSet ad-banners",
+    "method": "PUT",
+    "url": "/ad-banners/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:17.833150",
+    "test_name": "ViewSet ad-banners",
+    "method": "PUT",
+    "url": "/ad-banners/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:17.878878",
+    "test_name": "ViewSet ad-banners",
+    "method": "PATCH",
+    "url": "/ad-banners/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:17.925968",
+    "test_name": "ViewSet ad-banners",
+    "method": "PATCH",
+    "url": "/ad-banners/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:17.973896",
+    "test_name": "ViewSet ad-banners",
+    "method": "PATCH",
+    "url": "/ad-banners/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:18.021977",
+    "test_name": "ViewSet ad-banners",
+    "method": "PATCH",
+    "url": "/ad-banners/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:18.068121",
+    "test_name": "ViewSet ad-banners",
+    "method": "DELETE",
+    "url": "/ad-banners/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:18.113913",
+    "test_name": "ViewSet ad-banners",
+    "method": "DELETE",
+    "url": "/ad-banners/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:18.159929",
+    "test_name": "ViewSet ad-banners",
+    "method": "DELETE",
+    "url": "/ad-banners/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:18.207941",
+    "test_name": "ViewSet ad-banners",
+    "method": "DELETE",
+    "url": "/ad-banners/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:18.253975",
+    "test_name": "ViewSet nearest-shops",
+    "method": "GET",
+    "url": "/nearest-shops/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:18.300128",
+    "test_name": "ViewSet nearest-shops Detail",
+    "method": "GET",
+    "url": "/nearest-shops/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:18.345827",
+    "test_name": "ViewSet nearest-shops",
+    "method": "GET",
+    "url": "/nearest-shops/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:18.391955",
+    "test_name": "ViewSet nearest-shops Detail",
+    "method": "GET",
+    "url": "/nearest-shops/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:18.439925",
+    "test_name": "ViewSet nearest-shops",
+    "method": "GET",
+    "url": "/nearest-shops/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:18.485885",
+    "test_name": "ViewSet nearest-shops Detail",
+    "method": "GET",
+    "url": "/nearest-shops/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:18.530882",
+    "test_name": "ViewSet nearest-shops",
+    "method": "GET",
+    "url": "/nearest-shops/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:18.576979",
+    "test_name": "ViewSet nearest-shops Detail",
+    "method": "GET",
+    "url": "/nearest-shops/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:18.623965",
+    "test_name": "ViewSet nearest-shops",
+    "method": "POST",
+    "url": "/nearest-shops/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:18.669980",
+    "test_name": "ViewSet nearest-shops",
+    "method": "POST",
+    "url": "/nearest-shops/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:18.714895",
+    "test_name": "ViewSet nearest-shops",
+    "method": "POST",
+    "url": "/nearest-shops/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:18.761121",
+    "test_name": "ViewSet nearest-shops",
+    "method": "POST",
+    "url": "/nearest-shops/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:18.807927",
+    "test_name": "ViewSet nearest-shops",
+    "method": "PUT",
+    "url": "/nearest-shops/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:18.854946",
+    "test_name": "ViewSet nearest-shops",
+    "method": "PUT",
+    "url": "/nearest-shops/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:18.901122",
+    "test_name": "ViewSet nearest-shops",
+    "method": "PUT",
+    "url": "/nearest-shops/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:18.946951",
+    "test_name": "ViewSet nearest-shops",
+    "method": "PUT",
+    "url": "/nearest-shops/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:18.992943",
+    "test_name": "ViewSet nearest-shops",
+    "method": "PATCH",
+    "url": "/nearest-shops/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:19.041887",
+    "test_name": "ViewSet nearest-shops",
+    "method": "PATCH",
+    "url": "/nearest-shops/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:19.088935",
+    "test_name": "ViewSet nearest-shops",
+    "method": "PATCH",
+    "url": "/nearest-shops/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:19.135873",
+    "test_name": "ViewSet nearest-shops",
+    "method": "PATCH",
+    "url": "/nearest-shops/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:19.180887",
+    "test_name": "ViewSet nearest-shops",
+    "method": "DELETE",
+    "url": "/nearest-shops/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:19.227284",
+    "test_name": "ViewSet nearest-shops",
+    "method": "DELETE",
+    "url": "/nearest-shops/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:19.273950",
+    "test_name": "ViewSet nearest-shops",
+    "method": "DELETE",
+    "url": "/nearest-shops/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:19.321991",
+    "test_name": "ViewSet nearest-shops",
+    "method": "DELETE",
+    "url": "/nearest-shops/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:19.371945",
+    "test_name": "ViewSet visit-passes",
+    "method": "GET",
+    "url": "/visit-passes/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:19.418178",
+    "test_name": "ViewSet visit-passes Detail",
+    "method": "GET",
+    "url": "/visit-passes/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:19.463925",
+    "test_name": "ViewSet visit-passes",
+    "method": "GET",
+    "url": "/visit-passes/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:19.509864",
+    "test_name": "ViewSet visit-passes Detail",
+    "method": "GET",
+    "url": "/visit-passes/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:19.555946",
+    "test_name": "ViewSet visit-passes",
+    "method": "GET",
+    "url": "/visit-passes/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:19.603983",
+    "test_name": "ViewSet visit-passes Detail",
+    "method": "GET",
+    "url": "/visit-passes/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:19.650913",
+    "test_name": "ViewSet visit-passes",
+    "method": "GET",
+    "url": "/visit-passes/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:19.695911",
+    "test_name": "ViewSet visit-passes Detail",
+    "method": "GET",
+    "url": "/visit-passes/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:19.742262",
+    "test_name": "ViewSet visit-passes",
+    "method": "POST",
+    "url": "/visit-passes/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:19.788994",
+    "test_name": "ViewSet visit-passes",
+    "method": "POST",
+    "url": "/visit-passes/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:19.837015",
+    "test_name": "ViewSet visit-passes",
+    "method": "POST",
+    "url": "/visit-passes/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:19.882924",
+    "test_name": "ViewSet visit-passes",
+    "method": "POST",
+    "url": "/visit-passes/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:19.928873",
+    "test_name": "ViewSet visit-passes",
+    "method": "PUT",
+    "url": "/visit-passes/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:19.975125",
+    "test_name": "ViewSet visit-passes",
+    "method": "PUT",
+    "url": "/visit-passes/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:20.021905",
+    "test_name": "ViewSet visit-passes",
+    "method": "PUT",
+    "url": "/visit-passes/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:20.068963",
+    "test_name": "ViewSet visit-passes",
+    "method": "PUT",
+    "url": "/visit-passes/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:20.114899",
+    "test_name": "ViewSet visit-passes",
+    "method": "PATCH",
+    "url": "/visit-passes/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:20.160947",
+    "test_name": "ViewSet visit-passes",
+    "method": "PATCH",
+    "url": "/visit-passes/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:20.206920",
+    "test_name": "ViewSet visit-passes",
+    "method": "PATCH",
+    "url": "/visit-passes/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:20.254033",
+    "test_name": "ViewSet visit-passes",
+    "method": "PATCH",
+    "url": "/visit-passes/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:20.299866",
+    "test_name": "ViewSet visit-passes",
+    "method": "DELETE",
+    "url": "/visit-passes/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:20.344822",
+    "test_name": "ViewSet visit-passes",
+    "method": "DELETE",
+    "url": "/visit-passes/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:20.391054",
+    "test_name": "ViewSet visit-passes",
+    "method": "DELETE",
+    "url": "/visit-passes/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:20.439921",
+    "test_name": "ViewSet visit-passes",
+    "method": "DELETE",
+    "url": "/visit-passes/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:20.486983",
+    "test_name": "ViewSet pre-approved-entries",
+    "method": "GET",
+    "url": "/pre-approved-entries/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:20.533940",
+    "test_name": "ViewSet pre-approved-entries Detail",
+    "method": "GET",
+    "url": "/pre-approved-entries/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:20.578921",
+    "test_name": "ViewSet pre-approved-entries",
+    "method": "GET",
+    "url": "/pre-approved-entries/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:20.626866",
+    "test_name": "ViewSet pre-approved-entries Detail",
+    "method": "GET",
+    "url": "/pre-approved-entries/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:20.673912",
+    "test_name": "ViewSet pre-approved-entries",
+    "method": "GET",
+    "url": "/pre-approved-entries/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:20.721945",
+    "test_name": "ViewSet pre-approved-entries Detail",
+    "method": "GET",
+    "url": "/pre-approved-entries/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:20.768992",
+    "test_name": "ViewSet pre-approved-entries",
+    "method": "GET",
+    "url": "/pre-approved-entries/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:20.815190",
+    "test_name": "ViewSet pre-approved-entries Detail",
+    "method": "GET",
+    "url": "/pre-approved-entries/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:20.860926",
+    "test_name": "ViewSet pre-approved-entries",
+    "method": "POST",
+    "url": "/pre-approved-entries/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:20.909149",
+    "test_name": "ViewSet pre-approved-entries",
+    "method": "POST",
+    "url": "/pre-approved-entries/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:20.955915",
+    "test_name": "ViewSet pre-approved-entries",
+    "method": "POST",
+    "url": "/pre-approved-entries/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:21.002807",
+    "test_name": "ViewSet pre-approved-entries",
+    "method": "POST",
+    "url": "/pre-approved-entries/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:21.047951",
+    "test_name": "ViewSet pre-approved-entries",
+    "method": "PUT",
+    "url": "/pre-approved-entries/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:21.094999",
+    "test_name": "ViewSet pre-approved-entries",
+    "method": "PUT",
+    "url": "/pre-approved-entries/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:21.143486",
+    "test_name": "ViewSet pre-approved-entries",
+    "method": "PUT",
+    "url": "/pre-approved-entries/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:21.190949",
+    "test_name": "ViewSet pre-approved-entries",
+    "method": "PUT",
+    "url": "/pre-approved-entries/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:21.240002",
+    "test_name": "ViewSet pre-approved-entries",
+    "method": "PATCH",
+    "url": "/pre-approved-entries/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:21.287023",
+    "test_name": "ViewSet pre-approved-entries",
+    "method": "PATCH",
+    "url": "/pre-approved-entries/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:21.333941",
+    "test_name": "ViewSet pre-approved-entries",
+    "method": "PATCH",
+    "url": "/pre-approved-entries/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:21.378929",
+    "test_name": "ViewSet pre-approved-entries",
+    "method": "PATCH",
+    "url": "/pre-approved-entries/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:21.425004",
+    "test_name": "ViewSet pre-approved-entries",
+    "method": "DELETE",
+    "url": "/pre-approved-entries/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:21.472971",
+    "test_name": "ViewSet pre-approved-entries",
+    "method": "DELETE",
+    "url": "/pre-approved-entries/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:21.519995",
+    "test_name": "ViewSet pre-approved-entries",
+    "method": "DELETE",
+    "url": "/pre-approved-entries/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:21.564949",
+    "test_name": "ViewSet pre-approved-entries",
+    "method": "DELETE",
+    "url": "/pre-approved-entries/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:21.611181",
+    "test_name": "ViewSet registration-requests",
+    "method": "GET",
+    "url": "/registration-requests/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:21.660092",
+    "test_name": "ViewSet registration-requests Detail",
+    "method": "GET",
+    "url": "/registration-requests/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:21.706926",
+    "test_name": "ViewSet registration-requests",
+    "method": "GET",
+    "url": "/registration-requests/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:21.753940",
+    "test_name": "ViewSet registration-requests Detail",
+    "method": "GET",
+    "url": "/registration-requests/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:21.798969",
+    "test_name": "ViewSet registration-requests",
+    "method": "GET",
+    "url": "/registration-requests/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:21.845084",
+    "test_name": "ViewSet registration-requests Detail",
+    "method": "GET",
+    "url": "/registration-requests/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:21.893236",
+    "test_name": "ViewSet registration-requests",
+    "method": "GET",
+    "url": "/registration-requests/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:21.940904",
+    "test_name": "ViewSet registration-requests Detail",
+    "method": "GET",
+    "url": "/registration-requests/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:21.988944",
+    "test_name": "ViewSet registration-requests",
+    "method": "POST",
+    "url": "/registration-requests/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:22.035995",
+    "test_name": "ViewSet registration-requests",
+    "method": "POST",
+    "url": "/registration-requests/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:22.082942",
+    "test_name": "ViewSet registration-requests",
+    "method": "POST",
+    "url": "/registration-requests/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:22.128898",
+    "test_name": "ViewSet registration-requests",
+    "method": "POST",
+    "url": "/registration-requests/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:22.174940",
+    "test_name": "ViewSet registration-requests",
+    "method": "PUT",
+    "url": "/registration-requests/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:22.221952",
+    "test_name": "ViewSet registration-requests",
+    "method": "PUT",
+    "url": "/registration-requests/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:22.269462",
+    "test_name": "ViewSet registration-requests",
+    "method": "PUT",
+    "url": "/registration-requests/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:22.327798",
+    "test_name": "ViewSet registration-requests",
+    "method": "PUT",
+    "url": "/registration-requests/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:22.374812",
+    "test_name": "ViewSet registration-requests",
+    "method": "PATCH",
+    "url": "/registration-requests/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:22.420810",
+    "test_name": "ViewSet registration-requests",
+    "method": "PATCH",
+    "url": "/registration-requests/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:22.466958",
+    "test_name": "ViewSet registration-requests",
+    "method": "PATCH",
+    "url": "/registration-requests/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:22.512810",
+    "test_name": "ViewSet registration-requests",
+    "method": "PATCH",
+    "url": "/registration-requests/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:22.560180",
+    "test_name": "ViewSet registration-requests",
+    "method": "DELETE",
+    "url": "/registration-requests/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:22.606912",
+    "test_name": "ViewSet registration-requests",
+    "method": "DELETE",
+    "url": "/registration-requests/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:22.652965",
+    "test_name": "ViewSet registration-requests",
+    "method": "DELETE",
+    "url": "/registration-requests/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:22.697885",
+    "test_name": "ViewSet registration-requests",
+    "method": "DELETE",
+    "url": "/registration-requests/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:22.743928",
+    "test_name": "ViewSet users",
+    "method": "GET",
+    "url": "/users/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:22.792827",
+    "test_name": "ViewSet users Detail",
+    "method": "GET",
+    "url": "/users/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:22.840419",
+    "test_name": "ViewSet users",
+    "method": "GET",
+    "url": "/users/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:22.889001",
+    "test_name": "ViewSet users Detail",
+    "method": "GET",
+    "url": "/users/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:22.935891",
+    "test_name": "ViewSet users",
+    "method": "GET",
+    "url": "/users/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:22.980827",
+    "test_name": "ViewSet users Detail",
+    "method": "GET",
+    "url": "/users/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:23.026924",
+    "test_name": "ViewSet users",
+    "method": "GET",
+    "url": "/users/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:23.075913",
+    "test_name": "ViewSet users Detail",
+    "method": "GET",
+    "url": "/users/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:23.122883",
+    "test_name": "ViewSet users",
+    "method": "POST",
+    "url": "/users/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:23.168962",
+    "test_name": "ViewSet users",
+    "method": "POST",
+    "url": "/users/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:23.214119",
+    "test_name": "ViewSet users",
+    "method": "POST",
+    "url": "/users/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:23.260915",
+    "test_name": "ViewSet users",
+    "method": "POST",
+    "url": "/users/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:23.307822",
+    "test_name": "ViewSet users",
+    "method": "PUT",
+    "url": "/users/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:23.355375",
+    "test_name": "ViewSet users",
+    "method": "PUT",
+    "url": "/users/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:23.401964",
+    "test_name": "ViewSet users",
+    "method": "PUT",
+    "url": "/users/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:23.447963",
+    "test_name": "ViewSet users",
+    "method": "PUT",
+    "url": "/users/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:23.494896",
+    "test_name": "ViewSet users",
+    "method": "PATCH",
+    "url": "/users/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:23.540938",
+    "test_name": "ViewSet users",
+    "method": "PATCH",
+    "url": "/users/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:23.587922",
+    "test_name": "ViewSet users",
+    "method": "PATCH",
+    "url": "/users/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:23.635955",
+    "test_name": "ViewSet users",
+    "method": "PATCH",
+    "url": "/users/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:23.680846",
+    "test_name": "ViewSet users",
+    "method": "DELETE",
+    "url": "/users/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:23.727030",
+    "test_name": "ViewSet users",
+    "method": "DELETE",
+    "url": "/users/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:23.773913",
+    "test_name": "ViewSet users",
+    "method": "DELETE",
+    "url": "/users/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:23.819990",
+    "test_name": "ViewSet users",
+    "method": "DELETE",
+    "url": "/users/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:23.865891",
+    "test_name": "ViewSet permissions",
+    "method": "GET",
+    "url": "/permissions/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:23.912013",
+    "test_name": "ViewSet permissions Detail",
+    "method": "GET",
+    "url": "/permissions/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:23.958925",
+    "test_name": "ViewSet permissions",
+    "method": "GET",
+    "url": "/permissions/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:24.005927",
+    "test_name": "ViewSet permissions Detail",
+    "method": "GET",
+    "url": "/permissions/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:24.055003",
+    "test_name": "ViewSet permissions",
+    "method": "GET",
+    "url": "/permissions/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:24.100894",
+    "test_name": "ViewSet permissions Detail",
+    "method": "GET",
+    "url": "/permissions/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:24.147000",
+    "test_name": "ViewSet permissions",
+    "method": "GET",
+    "url": "/permissions/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:24.192907",
+    "test_name": "ViewSet permissions Detail",
+    "method": "GET",
+    "url": "/permissions/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:24.238869",
+    "test_name": "ViewSet permissions",
+    "method": "POST",
+    "url": "/permissions/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:24.285822",
+    "test_name": "ViewSet permissions",
+    "method": "POST",
+    "url": "/permissions/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:24.330823",
+    "test_name": "ViewSet permissions",
+    "method": "POST",
+    "url": "/permissions/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:24.377234",
+    "test_name": "ViewSet permissions",
+    "method": "POST",
+    "url": "/permissions/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:24.424873",
+    "test_name": "ViewSet permissions",
+    "method": "PUT",
+    "url": "/permissions/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:24.471977",
+    "test_name": "ViewSet permissions",
+    "method": "PUT",
+    "url": "/permissions/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:24.517853",
+    "test_name": "ViewSet permissions",
+    "method": "PUT",
+    "url": "/permissions/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:24.563038",
+    "test_name": "ViewSet permissions",
+    "method": "PUT",
+    "url": "/permissions/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:24.608932",
+    "test_name": "ViewSet permissions",
+    "method": "PATCH",
+    "url": "/permissions/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:24.655989",
+    "test_name": "ViewSet permissions",
+    "method": "PATCH",
+    "url": "/permissions/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:24.701933",
+    "test_name": "ViewSet permissions",
+    "method": "PATCH",
+    "url": "/permissions/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:24.747908",
+    "test_name": "ViewSet permissions",
+    "method": "PATCH",
+    "url": "/permissions/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:24.794041",
+    "test_name": "ViewSet permissions",
+    "method": "DELETE",
+    "url": "/permissions/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:24.840944",
+    "test_name": "ViewSet permissions",
+    "method": "DELETE",
+    "url": "/permissions/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:24.887018",
+    "test_name": "ViewSet permissions",
+    "method": "DELETE",
+    "url": "/permissions/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:24.932976",
+    "test_name": "ViewSet permissions",
+    "method": "DELETE",
+    "url": "/permissions/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:24.979077",
+    "test_name": "ViewSet user-permissions",
+    "method": "GET",
+    "url": "/user-permissions/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:25.024920",
+    "test_name": "ViewSet user-permissions Detail",
+    "method": "GET",
+    "url": "/user-permissions/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:25.073855",
+    "test_name": "ViewSet user-permissions",
+    "method": "GET",
+    "url": "/user-permissions/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:25.120001",
+    "test_name": "ViewSet user-permissions Detail",
+    "method": "GET",
+    "url": "/user-permissions/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:25.164890",
+    "test_name": "ViewSet user-permissions",
+    "method": "GET",
+    "url": "/user-permissions/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:25.211003",
+    "test_name": "ViewSet user-permissions Detail",
+    "method": "GET",
+    "url": "/user-permissions/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:25.257873",
+    "test_name": "ViewSet user-permissions",
+    "method": "GET",
+    "url": "/user-permissions/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:25.303862",
+    "test_name": "ViewSet user-permissions Detail",
+    "method": "GET",
+    "url": "/user-permissions/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:25.349953",
+    "test_name": "ViewSet user-permissions",
+    "method": "POST",
+    "url": "/user-permissions/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:25.397085",
+    "test_name": "ViewSet user-permissions",
+    "method": "POST",
+    "url": "/user-permissions/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:25.444026",
+    "test_name": "ViewSet user-permissions",
+    "method": "POST",
+    "url": "/user-permissions/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:25.490929",
+    "test_name": "ViewSet user-permissions",
+    "method": "POST",
+    "url": "/user-permissions/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:25.538927",
+    "test_name": "ViewSet user-permissions",
+    "method": "PUT",
+    "url": "/user-permissions/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:25.585825",
+    "test_name": "ViewSet user-permissions",
+    "method": "PUT",
+    "url": "/user-permissions/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:25.631077",
+    "test_name": "ViewSet user-permissions",
+    "method": "PUT",
+    "url": "/user-permissions/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:25.677989",
+    "test_name": "ViewSet user-permissions",
+    "method": "PUT",
+    "url": "/user-permissions/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:25.727084",
+    "test_name": "ViewSet user-permissions",
+    "method": "PATCH",
+    "url": "/user-permissions/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:25.772839",
+    "test_name": "ViewSet user-permissions",
+    "method": "PATCH",
+    "url": "/user-permissions/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:25.818971",
+    "test_name": "ViewSet user-permissions",
+    "method": "PATCH",
+    "url": "/user-permissions/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:25.864916",
+    "test_name": "ViewSet user-permissions",
+    "method": "PATCH",
+    "url": "/user-permissions/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:25.911893",
+    "test_name": "ViewSet user-permissions",
+    "method": "DELETE",
+    "url": "/user-permissions/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:25.959959",
+    "test_name": "ViewSet user-permissions",
+    "method": "DELETE",
+    "url": "/user-permissions/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:26.007001",
+    "test_name": "ViewSet user-permissions",
+    "method": "DELETE",
+    "url": "/user-permissions/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:26.057010",
+    "test_name": "ViewSet user-permissions",
+    "method": "DELETE",
+    "url": "/user-permissions/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:26.103979",
+    "test_name": "ViewSet staff-profiles",
+    "method": "GET",
+    "url": "/staff-profiles/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:26.157925",
+    "test_name": "ViewSet staff-profiles Detail",
+    "method": "GET",
+    "url": "/staff-profiles/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:26.212115",
+    "test_name": "ViewSet staff-profiles",
+    "method": "GET",
+    "url": "/staff-profiles/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:26.258910",
+    "test_name": "ViewSet staff-profiles Detail",
+    "method": "GET",
+    "url": "/staff-profiles/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:26.305935",
+    "test_name": "ViewSet staff-profiles",
+    "method": "GET",
+    "url": "/staff-profiles/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:26.351963",
+    "test_name": "ViewSet staff-profiles Detail",
+    "method": "GET",
+    "url": "/staff-profiles/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:26.397822",
+    "test_name": "ViewSet staff-profiles",
+    "method": "GET",
+    "url": "/staff-profiles/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:26.444226",
+    "test_name": "ViewSet staff-profiles Detail",
+    "method": "GET",
+    "url": "/staff-profiles/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:26.490966",
+    "test_name": "ViewSet staff-profiles",
+    "method": "POST",
+    "url": "/staff-profiles/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:26.537861",
+    "test_name": "ViewSet staff-profiles",
+    "method": "POST",
+    "url": "/staff-profiles/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:26.582879",
+    "test_name": "ViewSet staff-profiles",
+    "method": "POST",
+    "url": "/staff-profiles/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:26.629078",
+    "test_name": "ViewSet staff-profiles",
+    "method": "POST",
+    "url": "/staff-profiles/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:26.675966",
+    "test_name": "ViewSet staff-profiles",
+    "method": "PUT",
+    "url": "/staff-profiles/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:26.722926",
+    "test_name": "ViewSet staff-profiles",
+    "method": "PUT",
+    "url": "/staff-profiles/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:26.768905",
+    "test_name": "ViewSet staff-profiles",
+    "method": "PUT",
+    "url": "/staff-profiles/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:26.813932",
+    "test_name": "ViewSet staff-profiles",
+    "method": "PUT",
+    "url": "/staff-profiles/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:26.861103",
+    "test_name": "ViewSet staff-profiles",
+    "method": "PATCH",
+    "url": "/staff-profiles/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:26.907939",
+    "test_name": "ViewSet staff-profiles",
+    "method": "PATCH",
+    "url": "/staff-profiles/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:26.955806",
+    "test_name": "ViewSet staff-profiles",
+    "method": "PATCH",
+    "url": "/staff-profiles/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:27.002827",
+    "test_name": "ViewSet staff-profiles",
+    "method": "PATCH",
+    "url": "/staff-profiles/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:27.048987",
+    "test_name": "ViewSet staff-profiles",
+    "method": "DELETE",
+    "url": "/staff-profiles/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:27.095098",
+    "test_name": "ViewSet staff-profiles",
+    "method": "DELETE",
+    "url": "/staff-profiles/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:27.140924",
+    "test_name": "ViewSet staff-profiles",
+    "method": "DELETE",
+    "url": "/staff-profiles/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:27.187832",
+    "test_name": "ViewSet staff-profiles",
+    "method": "DELETE",
+    "url": "/staff-profiles/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:27.233871",
+    "test_name": "ViewSet staff-documents",
+    "method": "GET",
+    "url": "/staff-documents/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:27.279170",
+    "test_name": "ViewSet staff-documents Detail",
+    "method": "GET",
+    "url": "/staff-documents/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:27.324953",
+    "test_name": "ViewSet staff-documents",
+    "method": "GET",
+    "url": "/staff-documents/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:27.372900",
+    "test_name": "ViewSet staff-documents Detail",
+    "method": "GET",
+    "url": "/staff-documents/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:27.418891",
+    "test_name": "ViewSet staff-documents",
+    "method": "GET",
+    "url": "/staff-documents/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:27.463983",
+    "test_name": "ViewSet staff-documents Detail",
+    "method": "GET",
+    "url": "/staff-documents/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:27.511014",
+    "test_name": "ViewSet staff-documents",
+    "method": "GET",
+    "url": "/staff-documents/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:27.557893",
+    "test_name": "ViewSet staff-documents Detail",
+    "method": "GET",
+    "url": "/staff-documents/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:27.603961",
+    "test_name": "ViewSet staff-documents",
+    "method": "POST",
+    "url": "/staff-documents/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:27.649996",
+    "test_name": "ViewSet staff-documents",
+    "method": "POST",
+    "url": "/staff-documents/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:27.695910",
+    "test_name": "ViewSet staff-documents",
+    "method": "POST",
+    "url": "/staff-documents/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:27.744132",
+    "test_name": "ViewSet staff-documents",
+    "method": "POST",
+    "url": "/staff-documents/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:27.791933",
+    "test_name": "ViewSet staff-documents",
+    "method": "PUT",
+    "url": "/staff-documents/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:27.840910",
+    "test_name": "ViewSet staff-documents",
+    "method": "PUT",
+    "url": "/staff-documents/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:27.889927",
+    "test_name": "ViewSet staff-documents",
+    "method": "PUT",
+    "url": "/staff-documents/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:27.936988",
+    "test_name": "ViewSet staff-documents",
+    "method": "PUT",
+    "url": "/staff-documents/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:27.982854",
+    "test_name": "ViewSet staff-documents",
+    "method": "PATCH",
+    "url": "/staff-documents/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:28.029063",
+    "test_name": "ViewSet staff-documents",
+    "method": "PATCH",
+    "url": "/staff-documents/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:28.077052",
+    "test_name": "ViewSet staff-documents",
+    "method": "PATCH",
+    "url": "/staff-documents/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:28.124883",
+    "test_name": "ViewSet staff-documents",
+    "method": "PATCH",
+    "url": "/staff-documents/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:28.171935",
+    "test_name": "ViewSet staff-documents",
+    "method": "DELETE",
+    "url": "/staff-documents/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:28.217898",
+    "test_name": "ViewSet staff-documents",
+    "method": "DELETE",
+    "url": "/staff-documents/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:28.263022",
+    "test_name": "ViewSet staff-documents",
+    "method": "DELETE",
+    "url": "/staff-documents/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:28.307963",
+    "test_name": "ViewSet staff-documents",
+    "method": "DELETE",
+    "url": "/staff-documents/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:28.354851",
+    "test_name": "ViewSet society-photos",
+    "method": "GET",
+    "url": "/society-photos/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:28.401054",
+    "test_name": "ViewSet society-photos Detail",
+    "method": "GET",
+    "url": "/society-photos/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:28.447234",
+    "test_name": "ViewSet society-photos",
+    "method": "GET",
+    "url": "/society-photos/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:28.493943",
+    "test_name": "ViewSet society-photos Detail",
+    "method": "GET",
+    "url": "/society-photos/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:28.539880",
+    "test_name": "ViewSet society-photos",
+    "method": "GET",
+    "url": "/society-photos/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:28.587963",
+    "test_name": "ViewSet society-photos Detail",
+    "method": "GET",
+    "url": "/society-photos/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:28.633061",
+    "test_name": "ViewSet society-photos",
+    "method": "GET",
+    "url": "/society-photos/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:28.679070",
+    "test_name": "ViewSet society-photos Detail",
+    "method": "GET",
+    "url": "/society-photos/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:28.724929",
+    "test_name": "ViewSet society-photos",
+    "method": "POST",
+    "url": "/society-photos/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:28.772943",
+    "test_name": "ViewSet society-photos",
+    "method": "POST",
+    "url": "/society-photos/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:28.818830",
+    "test_name": "ViewSet society-photos",
+    "method": "POST",
+    "url": "/society-photos/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:28.863895",
+    "test_name": "ViewSet society-photos",
+    "method": "POST",
+    "url": "/society-photos/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:28.910917",
+    "test_name": "ViewSet society-photos",
+    "method": "PUT",
+    "url": "/society-photos/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:28.958935",
+    "test_name": "ViewSet society-photos",
+    "method": "PUT",
+    "url": "/society-photos/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:29.005903",
+    "test_name": "ViewSet society-photos",
+    "method": "PUT",
+    "url": "/society-photos/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:29.053052",
+    "test_name": "ViewSet society-photos",
+    "method": "PUT",
+    "url": "/society-photos/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:29.101962",
+    "test_name": "ViewSet society-photos",
+    "method": "PATCH",
+    "url": "/society-photos/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:29.147905",
+    "test_name": "ViewSet society-photos",
+    "method": "PATCH",
+    "url": "/society-photos/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:29.193835",
+    "test_name": "ViewSet society-photos",
+    "method": "PATCH",
+    "url": "/society-photos/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:29.240938",
+    "test_name": "ViewSet society-photos",
+    "method": "PATCH",
+    "url": "/society-photos/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:29.288895",
+    "test_name": "ViewSet society-photos",
+    "method": "DELETE",
+    "url": "/society-photos/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:29.334869",
+    "test_name": "ViewSet society-photos",
+    "method": "DELETE",
+    "url": "/society-photos/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:29.379985",
+    "test_name": "ViewSet society-photos",
+    "method": "DELETE",
+    "url": "/society-photos/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:29.426179",
+    "test_name": "ViewSet society-photos",
+    "method": "DELETE",
+    "url": "/society-photos/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:29.471962",
+    "test_name": "ViewSet society-documents",
+    "method": "GET",
+    "url": "/society-documents/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:29.517876",
+    "test_name": "ViewSet society-documents Detail",
+    "method": "GET",
+    "url": "/society-documents/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:29.562988",
+    "test_name": "ViewSet society-documents",
+    "method": "GET",
+    "url": "/society-documents/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:29.610370",
+    "test_name": "ViewSet society-documents Detail",
+    "method": "GET",
+    "url": "/society-documents/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:29.658963",
+    "test_name": "ViewSet society-documents",
+    "method": "GET",
+    "url": "/society-documents/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:29.705919",
+    "test_name": "ViewSet society-documents Detail",
+    "method": "GET",
+    "url": "/society-documents/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:29.751911",
+    "test_name": "ViewSet society-documents",
+    "method": "GET",
+    "url": "/society-documents/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:29.796895",
+    "test_name": "ViewSet society-documents Detail",
+    "method": "GET",
+    "url": "/society-documents/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:29.843220",
+    "test_name": "ViewSet society-documents",
+    "method": "POST",
+    "url": "/society-documents/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:29.889904",
+    "test_name": "ViewSet society-documents",
+    "method": "POST",
+    "url": "/society-documents/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:29.935904",
+    "test_name": "ViewSet society-documents",
+    "method": "POST",
+    "url": "/society-documents/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:29.980924",
+    "test_name": "ViewSet society-documents",
+    "method": "POST",
+    "url": "/society-documents/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:30.028939",
+    "test_name": "ViewSet society-documents",
+    "method": "PUT",
+    "url": "/society-documents/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:30.076166",
+    "test_name": "ViewSet society-documents",
+    "method": "PUT",
+    "url": "/society-documents/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:30.123932",
+    "test_name": "ViewSet society-documents",
+    "method": "PUT",
+    "url": "/society-documents/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:30.171026",
+    "test_name": "ViewSet society-documents",
+    "method": "PUT",
+    "url": "/society-documents/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:30.217059",
+    "test_name": "ViewSet society-documents",
+    "method": "PATCH",
+    "url": "/society-documents/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:30.263003",
+    "test_name": "ViewSet society-documents",
+    "method": "PATCH",
+    "url": "/society-documents/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:30.307881",
+    "test_name": "ViewSet society-documents",
+    "method": "PATCH",
+    "url": "/society-documents/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:30.354836",
+    "test_name": "ViewSet society-documents",
+    "method": "PATCH",
+    "url": "/society-documents/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:30.401834",
+    "test_name": "ViewSet society-documents",
+    "method": "DELETE",
+    "url": "/society-documents/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:30.447912",
+    "test_name": "ViewSet society-documents",
+    "method": "DELETE",
+    "url": "/society-documents/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:30.495165",
+    "test_name": "ViewSet society-documents",
+    "method": "DELETE",
+    "url": "/society-documents/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:30.540998",
+    "test_name": "ViewSet society-documents",
+    "method": "DELETE",
+    "url": "/society-documents/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:30.588958",
+    "test_name": "ViewSet society-facilities",
+    "method": "GET",
+    "url": "/society-facilities/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:30.635860",
+    "test_name": "ViewSet society-facilities Detail",
+    "method": "GET",
+    "url": "/society-facilities/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:30.680967",
+    "test_name": "ViewSet society-facilities",
+    "method": "GET",
+    "url": "/society-facilities/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:30.727144",
+    "test_name": "ViewSet society-facilities Detail",
+    "method": "GET",
+    "url": "/society-facilities/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:30.773923",
+    "test_name": "ViewSet society-facilities",
+    "method": "GET",
+    "url": "/society-facilities/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:30.819968",
+    "test_name": "ViewSet society-facilities Detail",
+    "method": "GET",
+    "url": "/society-facilities/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:30.865098",
+    "test_name": "ViewSet society-facilities",
+    "method": "GET",
+    "url": "/society-facilities/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:30.911921",
+    "test_name": "ViewSet society-facilities Detail",
+    "method": "GET",
+    "url": "/society-facilities/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:30.958934",
+    "test_name": "ViewSet society-facilities",
+    "method": "POST",
+    "url": "/society-facilities/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:31.005976",
+    "test_name": "ViewSet society-facilities",
+    "method": "POST",
+    "url": "/society-facilities/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:31.052936",
+    "test_name": "ViewSet society-facilities",
+    "method": "POST",
+    "url": "/society-facilities/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:31.100139",
+    "test_name": "ViewSet society-facilities",
+    "method": "POST",
+    "url": "/society-facilities/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:31.147018",
+    "test_name": "ViewSet society-facilities",
+    "method": "PUT",
+    "url": "/society-facilities/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:31.201987",
+    "test_name": "ViewSet society-facilities",
+    "method": "PUT",
+    "url": "/society-facilities/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:31.253817",
+    "test_name": "ViewSet society-facilities",
+    "method": "PUT",
+    "url": "/society-facilities/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:31.301517",
+    "test_name": "ViewSet society-facilities",
+    "method": "PUT",
+    "url": "/society-facilities/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:31.348908",
+    "test_name": "ViewSet society-facilities",
+    "method": "PATCH",
+    "url": "/society-facilities/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:31.394979",
+    "test_name": "ViewSet society-facilities",
+    "method": "PATCH",
+    "url": "/society-facilities/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:31.441922",
+    "test_name": "ViewSet society-facilities",
+    "method": "PATCH",
+    "url": "/society-facilities/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:31.489049",
+    "test_name": "ViewSet society-facilities",
+    "method": "PATCH",
+    "url": "/society-facilities/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:31.534931",
+    "test_name": "ViewSet society-facilities",
+    "method": "DELETE",
+    "url": "/society-facilities/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:31.579959",
+    "test_name": "ViewSet society-facilities",
+    "method": "DELETE",
+    "url": "/society-facilities/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:31.626090",
+    "test_name": "ViewSet society-facilities",
+    "method": "DELETE",
+    "url": "/society-facilities/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:31.673956",
+    "test_name": "ViewSet society-facilities",
+    "method": "DELETE",
+    "url": "/society-facilities/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:31.719961",
+    "test_name": "ViewSet flat-photos",
+    "method": "GET",
+    "url": "/flat-photos/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:31.764833",
+    "test_name": "ViewSet flat-photos Detail",
+    "method": "GET",
+    "url": "/flat-photos/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:31.810909",
+    "test_name": "ViewSet flat-photos",
+    "method": "GET",
+    "url": "/flat-photos/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:31.857952",
+    "test_name": "ViewSet flat-photos Detail",
+    "method": "GET",
+    "url": "/flat-photos/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:31.904978",
+    "test_name": "ViewSet flat-photos",
+    "method": "GET",
+    "url": "/flat-photos/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:31.950222",
+    "test_name": "ViewSet flat-photos Detail",
+    "method": "GET",
+    "url": "/flat-photos/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:31.997201",
+    "test_name": "ViewSet flat-photos",
+    "method": "GET",
+    "url": "/flat-photos/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:32.042965",
+    "test_name": "ViewSet flat-photos Detail",
+    "method": "GET",
+    "url": "/flat-photos/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:32.089941",
+    "test_name": "ViewSet flat-photos",
+    "method": "POST",
+    "url": "/flat-photos/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:32.135836",
+    "test_name": "ViewSet flat-photos",
+    "method": "POST",
+    "url": "/flat-photos/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:32.180818",
+    "test_name": "ViewSet flat-photos",
+    "method": "POST",
+    "url": "/flat-photos/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:32.227220",
+    "test_name": "ViewSet flat-photos",
+    "method": "POST",
+    "url": "/flat-photos/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": false,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:32.273940",
+    "test_name": "ViewSet flat-photos",
+    "method": "PUT",
+    "url": "/flat-photos/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:32.321990",
+    "test_name": "ViewSet flat-photos",
+    "method": "PUT",
+    "url": "/flat-photos/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:32.367061",
+    "test_name": "ViewSet flat-photos",
+    "method": "PUT",
+    "url": "/flat-photos/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:32.413905",
+    "test_name": "ViewSet flat-photos",
+    "method": "PUT",
+    "url": "/flat-photos/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:32.460149",
+    "test_name": "ViewSet flat-photos",
+    "method": "PATCH",
+    "url": "/flat-photos/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:32.506926",
+    "test_name": "ViewSet flat-photos",
+    "method": "PATCH",
+    "url": "/flat-photos/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:32.553949",
+    "test_name": "ViewSet flat-photos",
+    "method": "PATCH",
+    "url": "/flat-photos/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:32.599226",
+    "test_name": "ViewSet flat-photos",
+    "method": "PATCH",
+    "url": "/flat-photos/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:32.644866",
+    "test_name": "ViewSet flat-photos",
+    "method": "DELETE",
+    "url": "/flat-photos/1/",
+    "role": "ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:32.690945",
+    "test_name": "ViewSet flat-photos",
+    "method": "DELETE",
+    "url": "/flat-photos/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:32.736941",
+    "test_name": "ViewSet flat-photos",
+    "method": "DELETE",
+    "url": "/flat-photos/1/",
+    "role": "MEMBER",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  },
+  {
+    "timestamp": "2025-09-23T13:48:32.782096",
+    "test_name": "ViewSet flat-photos",
+    "method": "DELETE",
+    "url": "/flat-photos/1/",
+    "role": "STAFF",
+    "status_code": 404,
+    "success": true,
+    "message": "Not Found"
+  }
+]

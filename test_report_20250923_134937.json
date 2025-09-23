@@ -1,0 +1,6932 @@
+[
+  {
+    "timestamp": "2025-09-23T13:49:09.337934",
+    "test_name": "Auth Endpoint",
+    "method": "POST",
+    "url": "/auth/register/",
+    "role": "ANONYMOUS",
+    "status_code": 400,
+    "success": true,
+    "message": "Bad Request"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:09.380943",
+    "test_name": "Auth Endpoint",
+    "method": "POST",
+    "url": "/auth/login/",
+    "role": "ANONYMOUS",
+    "status_code": 400,
+    "success": true,
+    "message": "Bad Request"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:09.424050",
+    "test_name": "Auth Endpoint",
+    "method": "POST",
+    "url": "/auth/logout/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:09.468901",
+    "test_name": "Auth Endpoint",
+    "method": "POST",
+    "url": "/auth/logout/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:09.512076",
+    "test_name": "Auth Endpoint",
+    "method": "POST",
+    "url": "/auth/logout/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:09.554826",
+    "test_name": "Auth Endpoint",
+    "method": "POST",
+    "url": "/auth/logout/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:09.599030",
+    "test_name": "Auth Endpoint",
+    "method": "GET",
+    "url": "/auth/profile/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:09.643334",
+    "test_name": "Auth Endpoint",
+    "method": "GET",
+    "url": "/auth/profile/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:09.686835",
+    "test_name": "Auth Endpoint",
+    "method": "GET",
+    "url": "/auth/profile/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:09.729826",
+    "test_name": "Auth Endpoint",
+    "method": "GET",
+    "url": "/auth/profile/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:09.772956",
+    "test_name": "Auth Endpoint",
+    "method": "PUT",
+    "url": "/auth/profile/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:09.816849",
+    "test_name": "Auth Endpoint",
+    "method": "PUT",
+    "url": "/auth/profile/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:09.860143",
+    "test_name": "Auth Endpoint",
+    "method": "PUT",
+    "url": "/auth/profile/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:09.903966",
+    "test_name": "Auth Endpoint",
+    "method": "PUT",
+    "url": "/auth/profile/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:09.947978",
+    "test_name": "Auth Endpoint",
+    "method": "POST",
+    "url": "/auth/token/refresh/",
+    "role": "ANONYMOUS",
+    "status_code": 400,
+    "success": true,
+    "message": "Bad Request"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:09.993104",
+    "test_name": "Auth Endpoint",
+    "method": "POST",
+    "url": "/auth/request-otp/",
+    "role": "ANONYMOUS",
+    "status_code": 400,
+    "success": true,
+    "message": "Bad Request"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:10.037916",
+    "test_name": "Auth Endpoint",
+    "method": "POST",
+    "url": "/auth/verify-otp/",
+    "role": "ANONYMOUS",
+    "status_code": 400,
+    "success": true,
+    "message": "Bad Request"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:10.080954",
+    "test_name": "Auth Endpoint",
+    "method": "POST",
+    "url": "/auth/create-user/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:10.124036",
+    "test_name": "Auth Endpoint",
+    "method": "POST",
+    "url": "/auth/create-user/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:10.168849",
+    "test_name": "Auth Endpoint",
+    "method": "POST",
+    "url": "/auth/create-user/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:10.211831",
+    "test_name": "Auth Endpoint",
+    "method": "POST",
+    "url": "/auth/create-user/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:10.255907",
+    "test_name": "Auth Endpoint",
+    "method": "GET",
+    "url": "/auth/my-permissions/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:10.299953",
+    "test_name": "Auth Endpoint",
+    "method": "GET",
+    "url": "/auth/my-permissions/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:10.343091",
+    "test_name": "Auth Endpoint",
+    "method": "GET",
+    "url": "/auth/my-permissions/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:10.386962",
+    "test_name": "Auth Endpoint",
+    "method": "GET",
+    "url": "/auth/my-permissions/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:10.429881",
+    "test_name": "Auth Endpoint",
+    "method": "POST",
+    "url": "/auth/check-permission/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:10.473959",
+    "test_name": "Auth Endpoint",
+    "method": "POST",
+    "url": "/auth/check-permission/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:10.517903",
+    "test_name": "Auth Endpoint",
+    "method": "POST",
+    "url": "/auth/check-permission/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:10.561249",
+    "test_name": "Auth Endpoint",
+    "method": "POST",
+    "url": "/auth/check-permission/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:10.604933",
+    "test_name": "Auth Endpoint",
+    "method": "GET",
+    "url": "/auth/user-permissions/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:10.647938",
+    "test_name": "Auth Endpoint",
+    "method": "GET",
+    "url": "/auth/user-permissions/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:10.690978",
+    "test_name": "Auth Endpoint",
+    "method": "GET",
+    "url": "/auth/user-permissions/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:10.734810",
+    "test_name": "Auth Endpoint",
+    "method": "GET",
+    "url": "/auth/user-permissions/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:10.779096",
+    "test_name": "Auth Endpoint",
+    "method": "GET",
+    "url": "/auth/available-permissions/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:10.821918",
+    "test_name": "Auth Endpoint",
+    "method": "GET",
+    "url": "/auth/available-permissions/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:10.864928",
+    "test_name": "Auth Endpoint",
+    "method": "GET",
+    "url": "/auth/available-permissions/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:10.908975",
+    "test_name": "Auth Endpoint",
+    "method": "GET",
+    "url": "/auth/available-permissions/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:10.952931",
+    "test_name": "Auth Endpoint",
+    "method": "POST",
+    "url": "/auth/assign-permission/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:10.996194",
+    "test_name": "Auth Endpoint",
+    "method": "POST",
+    "url": "/auth/assign-permission/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:11.038945",
+    "test_name": "Auth Endpoint",
+    "method": "POST",
+    "url": "/auth/assign-permission/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:11.083897",
+    "test_name": "Auth Endpoint",
+    "method": "POST",
+    "url": "/auth/assign-permission/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:11.127184",
+    "test_name": "Auth Endpoint",
+    "method": "GET",
+    "url": "/home-dashboard/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:11.170915",
+    "test_name": "Auth Endpoint",
+    "method": "GET",
+    "url": "/home-dashboard/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:11.213899",
+    "test_name": "Auth Endpoint",
+    "method": "GET",
+    "url": "/home-dashboard/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:11.256923",
+    "test_name": "Auth Endpoint",
+    "method": "GET",
+    "url": "/home-dashboard/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:11.301892",
+    "test_name": "ViewSet societies",
+    "method": "GET",
+    "url": "/societies/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:11.344823",
+    "test_name": "ViewSet societies Detail",
+    "method": "GET",
+    "url": "/societies/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:11.387920",
+    "test_name": "ViewSet societies",
+    "method": "GET",
+    "url": "/societies/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:11.430971",
+    "test_name": "ViewSet societies Detail",
+    "method": "GET",
+    "url": "/societies/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:11.473905",
+    "test_name": "ViewSet societies",
+    "method": "GET",
+    "url": "/societies/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:11.517962",
+    "test_name": "ViewSet societies Detail",
+    "method": "GET",
+    "url": "/societies/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:11.561168",
+    "test_name": "ViewSet societies",
+    "method": "GET",
+    "url": "/societies/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:11.604883",
+    "test_name": "ViewSet societies Detail",
+    "method": "GET",
+    "url": "/societies/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:11.647991",
+    "test_name": "ViewSet societies",
+    "method": "POST",
+    "url": "/societies/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:11.690944",
+    "test_name": "ViewSet societies",
+    "method": "POST",
+    "url": "/societies/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:11.735934",
+    "test_name": "ViewSet societies",
+    "method": "POST",
+    "url": "/societies/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:11.779169",
+    "test_name": "ViewSet societies",
+    "method": "POST",
+    "url": "/societies/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:11.821977",
+    "test_name": "ViewSet societies",
+    "method": "PUT",
+    "url": "/societies/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:11.864922",
+    "test_name": "ViewSet societies",
+    "method": "PUT",
+    "url": "/societies/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:11.907975",
+    "test_name": "ViewSet societies",
+    "method": "PUT",
+    "url": "/societies/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:11.953931",
+    "test_name": "ViewSet societies",
+    "method": "PUT",
+    "url": "/societies/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:11.996864",
+    "test_name": "ViewSet societies",
+    "method": "PATCH",
+    "url": "/societies/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:12.039868",
+    "test_name": "ViewSet societies",
+    "method": "PATCH",
+    "url": "/societies/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:12.082841",
+    "test_name": "ViewSet societies",
+    "method": "PATCH",
+    "url": "/societies/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:12.127013",
+    "test_name": "ViewSet societies",
+    "method": "PATCH",
+    "url": "/societies/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:12.171007",
+    "test_name": "ViewSet societies",
+    "method": "DELETE",
+    "url": "/societies/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:12.213918",
+    "test_name": "ViewSet societies",
+    "method": "DELETE",
+    "url": "/societies/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:12.256953",
+    "test_name": "ViewSet societies",
+    "method": "DELETE",
+    "url": "/societies/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:12.299858",
+    "test_name": "ViewSet societies",
+    "method": "DELETE",
+    "url": "/societies/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:12.344186",
+    "test_name": "ViewSet flats",
+    "method": "GET",
+    "url": "/flats/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:12.388962",
+    "test_name": "ViewSet flats Detail",
+    "method": "GET",
+    "url": "/flats/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:12.431886",
+    "test_name": "ViewSet flats",
+    "method": "GET",
+    "url": "/flats/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:12.476058",
+    "test_name": "ViewSet flats Detail",
+    "method": "GET",
+    "url": "/flats/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:12.519927",
+    "test_name": "ViewSet flats",
+    "method": "GET",
+    "url": "/flats/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:12.562891",
+    "test_name": "ViewSet flats Detail",
+    "method": "GET",
+    "url": "/flats/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:12.605969",
+    "test_name": "ViewSet flats",
+    "method": "GET",
+    "url": "/flats/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:12.648948",
+    "test_name": "ViewSet flats Detail",
+    "method": "GET",
+    "url": "/flats/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:12.691941",
+    "test_name": "ViewSet flats",
+    "method": "POST",
+    "url": "/flats/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:12.735926",
+    "test_name": "ViewSet flats",
+    "method": "POST",
+    "url": "/flats/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:12.779271",
+    "test_name": "ViewSet flats",
+    "method": "POST",
+    "url": "/flats/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:12.822917",
+    "test_name": "ViewSet flats",
+    "method": "POST",
+    "url": "/flats/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:12.865966",
+    "test_name": "ViewSet flats",
+    "method": "PUT",
+    "url": "/flats/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:12.909333",
+    "test_name": "ViewSet flats",
+    "method": "PUT",
+    "url": "/flats/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:12.952964",
+    "test_name": "ViewSet flats",
+    "method": "PUT",
+    "url": "/flats/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:12.996360",
+    "test_name": "ViewSet flats",
+    "method": "PUT",
+    "url": "/flats/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:13.039929",
+    "test_name": "ViewSet flats",
+    "method": "PATCH",
+    "url": "/flats/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:13.083916",
+    "test_name": "ViewSet flats",
+    "method": "PATCH",
+    "url": "/flats/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:13.127203",
+    "test_name": "ViewSet flats",
+    "method": "PATCH",
+    "url": "/flats/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:13.170949",
+    "test_name": "ViewSet flats",
+    "method": "PATCH",
+    "url": "/flats/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:13.213819",
+    "test_name": "ViewSet flats",
+    "method": "DELETE",
+    "url": "/flats/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:13.257952",
+    "test_name": "ViewSet flats",
+    "method": "DELETE",
+    "url": "/flats/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:13.301920",
+    "test_name": "ViewSet flats",
+    "method": "DELETE",
+    "url": "/flats/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:13.345126",
+    "test_name": "ViewSet flats",
+    "method": "DELETE",
+    "url": "/flats/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:13.388955",
+    "test_name": "ViewSet vehicles",
+    "method": "GET",
+    "url": "/vehicles/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:13.431929",
+    "test_name": "ViewSet vehicles Detail",
+    "method": "GET",
+    "url": "/vehicles/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:13.474950",
+    "test_name": "ViewSet vehicles",
+    "method": "GET",
+    "url": "/vehicles/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:13.518875",
+    "test_name": "ViewSet vehicles Detail",
+    "method": "GET",
+    "url": "/vehicles/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:13.562344",
+    "test_name": "ViewSet vehicles",
+    "method": "GET",
+    "url": "/vehicles/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:13.606846",
+    "test_name": "ViewSet vehicles Detail",
+    "method": "GET",
+    "url": "/vehicles/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:13.650892",
+    "test_name": "ViewSet vehicles",
+    "method": "GET",
+    "url": "/vehicles/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:13.695057",
+    "test_name": "ViewSet vehicles Detail",
+    "method": "GET",
+    "url": "/vehicles/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:13.738946",
+    "test_name": "ViewSet vehicles",
+    "method": "POST",
+    "url": "/vehicles/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:13.781977",
+    "test_name": "ViewSet vehicles",
+    "method": "POST",
+    "url": "/vehicles/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:13.824982",
+    "test_name": "ViewSet vehicles",
+    "method": "POST",
+    "url": "/vehicles/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:13.868898",
+    "test_name": "ViewSet vehicles",
+    "method": "POST",
+    "url": "/vehicles/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:13.912966",
+    "test_name": "ViewSet vehicles",
+    "method": "PUT",
+    "url": "/vehicles/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:13.956979",
+    "test_name": "ViewSet vehicles",
+    "method": "PUT",
+    "url": "/vehicles/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:14.001008",
+    "test_name": "ViewSet vehicles",
+    "method": "PUT",
+    "url": "/vehicles/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:14.044166",
+    "test_name": "ViewSet vehicles",
+    "method": "PUT",
+    "url": "/vehicles/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:14.087930",
+    "test_name": "ViewSet vehicles",
+    "method": "PATCH",
+    "url": "/vehicles/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:14.130894",
+    "test_name": "ViewSet vehicles",
+    "method": "PATCH",
+    "url": "/vehicles/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:14.174968",
+    "test_name": "ViewSet vehicles",
+    "method": "PATCH",
+    "url": "/vehicles/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:14.218851",
+    "test_name": "ViewSet vehicles",
+    "method": "PATCH",
+    "url": "/vehicles/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:14.262335",
+    "test_name": "ViewSet vehicles",
+    "method": "DELETE",
+    "url": "/vehicles/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:14.304933",
+    "test_name": "ViewSet vehicles",
+    "method": "DELETE",
+    "url": "/vehicles/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:14.347984",
+    "test_name": "ViewSet vehicles",
+    "method": "DELETE",
+    "url": "/vehicles/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:14.390932",
+    "test_name": "ViewSet vehicles",
+    "method": "DELETE",
+    "url": "/vehicles/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:14.418675",
+    "test_name": "ViewSet maintenance-bills",
+    "method": "GET",
+    "url": "/maintenance-bills/",
+    "role": "ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:14.439041",
+    "test_name": "ViewSet maintenance-bills Detail",
+    "method": "GET",
+    "url": "/maintenance-bills/1/",
+    "role": "ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:14.462378",
+    "test_name": "ViewSet maintenance-bills",
+    "method": "GET",
+    "url": "/maintenance-bills/",
+    "role": "SUB_ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:14.484114",
+    "test_name": "ViewSet maintenance-bills Detail",
+    "method": "GET",
+    "url": "/maintenance-bills/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:14.506045",
+    "test_name": "ViewSet maintenance-bills",
+    "method": "GET",
+    "url": "/maintenance-bills/",
+    "role": "MEMBER",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:14.528970",
+    "test_name": "ViewSet maintenance-bills Detail",
+    "method": "GET",
+    "url": "/maintenance-bills/1/",
+    "role": "MEMBER",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:14.550301",
+    "test_name": "ViewSet maintenance-bills",
+    "method": "GET",
+    "url": "/maintenance-bills/",
+    "role": "STAFF",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:14.570395",
+    "test_name": "ViewSet maintenance-bills Detail",
+    "method": "GET",
+    "url": "/maintenance-bills/1/",
+    "role": "STAFF",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:14.590482",
+    "test_name": "ViewSet maintenance-bills",
+    "method": "POST",
+    "url": "/maintenance-bills/",
+    "role": "ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:14.614629",
+    "test_name": "ViewSet maintenance-bills",
+    "method": "POST",
+    "url": "/maintenance-bills/",
+    "role": "SUB_ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:14.635655",
+    "test_name": "ViewSet maintenance-bills",
+    "method": "POST",
+    "url": "/maintenance-bills/",
+    "role": "MEMBER",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:14.657493",
+    "test_name": "ViewSet maintenance-bills",
+    "method": "POST",
+    "url": "/maintenance-bills/",
+    "role": "STAFF",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:14.681157",
+    "test_name": "ViewSet maintenance-bills",
+    "method": "PUT",
+    "url": "/maintenance-bills/1/",
+    "role": "ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:14.710485",
+    "test_name": "ViewSet maintenance-bills",
+    "method": "PUT",
+    "url": "/maintenance-bills/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:14.741705",
+    "test_name": "ViewSet maintenance-bills",
+    "method": "PUT",
+    "url": "/maintenance-bills/1/",
+    "role": "MEMBER",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:14.769928",
+    "test_name": "ViewSet maintenance-bills",
+    "method": "PUT",
+    "url": "/maintenance-bills/1/",
+    "role": "STAFF",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:14.790859",
+    "test_name": "ViewSet maintenance-bills",
+    "method": "PATCH",
+    "url": "/maintenance-bills/1/",
+    "role": "ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:14.816528",
+    "test_name": "ViewSet maintenance-bills",
+    "method": "PATCH",
+    "url": "/maintenance-bills/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:14.838002",
+    "test_name": "ViewSet maintenance-bills",
+    "method": "PATCH",
+    "url": "/maintenance-bills/1/",
+    "role": "MEMBER",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:14.860157",
+    "test_name": "ViewSet maintenance-bills",
+    "method": "PATCH",
+    "url": "/maintenance-bills/1/",
+    "role": "STAFF",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:14.881567",
+    "test_name": "ViewSet maintenance-bills",
+    "method": "DELETE",
+    "url": "/maintenance-bills/1/",
+    "role": "ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:14.904924",
+    "test_name": "ViewSet maintenance-bills",
+    "method": "DELETE",
+    "url": "/maintenance-bills/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:14.928291",
+    "test_name": "ViewSet maintenance-bills",
+    "method": "DELETE",
+    "url": "/maintenance-bills/1/",
+    "role": "MEMBER",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:14.949792",
+    "test_name": "ViewSet maintenance-bills",
+    "method": "DELETE",
+    "url": "/maintenance-bills/1/",
+    "role": "STAFF",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:14.972461",
+    "test_name": "ViewSet common-expenses",
+    "method": "GET",
+    "url": "/common-expenses/",
+    "role": "ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:14.997895",
+    "test_name": "ViewSet common-expenses Detail",
+    "method": "GET",
+    "url": "/common-expenses/1/",
+    "role": "ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:15.023425",
+    "test_name": "ViewSet common-expenses",
+    "method": "GET",
+    "url": "/common-expenses/",
+    "role": "SUB_ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:15.048498",
+    "test_name": "ViewSet common-expenses Detail",
+    "method": "GET",
+    "url": "/common-expenses/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:15.071274",
+    "test_name": "ViewSet common-expenses",
+    "method": "GET",
+    "url": "/common-expenses/",
+    "role": "MEMBER",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:15.091786",
+    "test_name": "ViewSet common-expenses Detail",
+    "method": "GET",
+    "url": "/common-expenses/1/",
+    "role": "MEMBER",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:15.114801",
+    "test_name": "ViewSet common-expenses",
+    "method": "GET",
+    "url": "/common-expenses/",
+    "role": "STAFF",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:15.135904",
+    "test_name": "ViewSet common-expenses Detail",
+    "method": "GET",
+    "url": "/common-expenses/1/",
+    "role": "STAFF",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:15.161487",
+    "test_name": "ViewSet common-expenses",
+    "method": "POST",
+    "url": "/common-expenses/",
+    "role": "ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:15.185030",
+    "test_name": "ViewSet common-expenses",
+    "method": "POST",
+    "url": "/common-expenses/",
+    "role": "SUB_ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:15.208118",
+    "test_name": "ViewSet common-expenses",
+    "method": "POST",
+    "url": "/common-expenses/",
+    "role": "MEMBER",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:15.232955",
+    "test_name": "ViewSet common-expenses",
+    "method": "POST",
+    "url": "/common-expenses/",
+    "role": "STAFF",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:15.257180",
+    "test_name": "ViewSet common-expenses",
+    "method": "PUT",
+    "url": "/common-expenses/1/",
+    "role": "ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:15.281041",
+    "test_name": "ViewSet common-expenses",
+    "method": "PUT",
+    "url": "/common-expenses/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:15.304856",
+    "test_name": "ViewSet common-expenses",
+    "method": "PUT",
+    "url": "/common-expenses/1/",
+    "role": "MEMBER",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:15.329400",
+    "test_name": "ViewSet common-expenses",
+    "method": "PUT",
+    "url": "/common-expenses/1/",
+    "role": "STAFF",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:15.431789",
+    "test_name": "ViewSet common-expenses",
+    "method": "PATCH",
+    "url": "/common-expenses/1/",
+    "role": "ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:15.457193",
+    "test_name": "ViewSet common-expenses",
+    "method": "PATCH",
+    "url": "/common-expenses/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:15.481391",
+    "test_name": "ViewSet common-expenses",
+    "method": "PATCH",
+    "url": "/common-expenses/1/",
+    "role": "MEMBER",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:15.505519",
+    "test_name": "ViewSet common-expenses",
+    "method": "PATCH",
+    "url": "/common-expenses/1/",
+    "role": "STAFF",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:15.531358",
+    "test_name": "ViewSet common-expenses",
+    "method": "DELETE",
+    "url": "/common-expenses/1/",
+    "role": "ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:15.555000",
+    "test_name": "ViewSet common-expenses",
+    "method": "DELETE",
+    "url": "/common-expenses/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:15.579912",
+    "test_name": "ViewSet common-expenses",
+    "method": "DELETE",
+    "url": "/common-expenses/1/",
+    "role": "MEMBER",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:15.605226",
+    "test_name": "ViewSet common-expenses",
+    "method": "DELETE",
+    "url": "/common-expenses/1/",
+    "role": "STAFF",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:15.648965",
+    "test_name": "ViewSet expense-splits",
+    "method": "GET",
+    "url": "/expense-splits/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:15.694198",
+    "test_name": "ViewSet expense-splits Detail",
+    "method": "GET",
+    "url": "/expense-splits/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:15.737919",
+    "test_name": "ViewSet expense-splits",
+    "method": "GET",
+    "url": "/expense-splits/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:15.780880",
+    "test_name": "ViewSet expense-splits Detail",
+    "method": "GET",
+    "url": "/expense-splits/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:15.823919",
+    "test_name": "ViewSet expense-splits",
+    "method": "GET",
+    "url": "/expense-splits/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:15.867010",
+    "test_name": "ViewSet expense-splits Detail",
+    "method": "GET",
+    "url": "/expense-splits/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:15.910116",
+    "test_name": "ViewSet expense-splits",
+    "method": "GET",
+    "url": "/expense-splits/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:15.953931",
+    "test_name": "ViewSet expense-splits Detail",
+    "method": "GET",
+    "url": "/expense-splits/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:15.996977",
+    "test_name": "ViewSet expense-splits",
+    "method": "POST",
+    "url": "/expense-splits/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:16.039972",
+    "test_name": "ViewSet expense-splits",
+    "method": "POST",
+    "url": "/expense-splits/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:16.082931",
+    "test_name": "ViewSet expense-splits",
+    "method": "POST",
+    "url": "/expense-splits/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:16.126236",
+    "test_name": "ViewSet expense-splits",
+    "method": "POST",
+    "url": "/expense-splits/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:16.169894",
+    "test_name": "ViewSet expense-splits",
+    "method": "PUT",
+    "url": "/expense-splits/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:16.213152",
+    "test_name": "ViewSet expense-splits",
+    "method": "PUT",
+    "url": "/expense-splits/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:16.255933",
+    "test_name": "ViewSet expense-splits",
+    "method": "PUT",
+    "url": "/expense-splits/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:16.299000",
+    "test_name": "ViewSet expense-splits",
+    "method": "PUT",
+    "url": "/expense-splits/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:16.341934",
+    "test_name": "ViewSet expense-splits",
+    "method": "PATCH",
+    "url": "/expense-splits/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:16.385840",
+    "test_name": "ViewSet expense-splits",
+    "method": "PATCH",
+    "url": "/expense-splits/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:16.428993",
+    "test_name": "ViewSet expense-splits",
+    "method": "PATCH",
+    "url": "/expense-splits/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:16.471967",
+    "test_name": "ViewSet expense-splits",
+    "method": "PATCH",
+    "url": "/expense-splits/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:16.514859",
+    "test_name": "ViewSet expense-splits",
+    "method": "DELETE",
+    "url": "/expense-splits/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:16.559063",
+    "test_name": "ViewSet expense-splits",
+    "method": "DELETE",
+    "url": "/expense-splits/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:16.602962",
+    "test_name": "ViewSet expense-splits",
+    "method": "DELETE",
+    "url": "/expense-splits/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:16.646015",
+    "test_name": "ViewSet expense-splits",
+    "method": "DELETE",
+    "url": "/expense-splits/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:16.688881",
+    "test_name": "ViewSet notices",
+    "method": "GET",
+    "url": "/notices/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:16.731960",
+    "test_name": "ViewSet notices Detail",
+    "method": "GET",
+    "url": "/notices/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:16.777009",
+    "test_name": "ViewSet notices",
+    "method": "GET",
+    "url": "/notices/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:16.820963",
+    "test_name": "ViewSet notices Detail",
+    "method": "GET",
+    "url": "/notices/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:16.863968",
+    "test_name": "ViewSet notices",
+    "method": "GET",
+    "url": "/notices/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:16.906882",
+    "test_name": "ViewSet notices Detail",
+    "method": "GET",
+    "url": "/notices/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:16.949923",
+    "test_name": "ViewSet notices",
+    "method": "GET",
+    "url": "/notices/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:16.993034",
+    "test_name": "ViewSet notices Detail",
+    "method": "GET",
+    "url": "/notices/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:17.036936",
+    "test_name": "ViewSet notices",
+    "method": "POST",
+    "url": "/notices/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:17.080028",
+    "test_name": "ViewSet notices",
+    "method": "POST",
+    "url": "/notices/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:17.122911",
+    "test_name": "ViewSet notices",
+    "method": "POST",
+    "url": "/notices/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:17.165895",
+    "test_name": "ViewSet notices",
+    "method": "POST",
+    "url": "/notices/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:17.209113",
+    "test_name": "ViewSet notices",
+    "method": "PUT",
+    "url": "/notices/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:17.252902",
+    "test_name": "ViewSet notices",
+    "method": "PUT",
+    "url": "/notices/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:17.296256",
+    "test_name": "ViewSet notices",
+    "method": "PUT",
+    "url": "/notices/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:17.339906",
+    "test_name": "ViewSet notices",
+    "method": "PUT",
+    "url": "/notices/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:17.382902",
+    "test_name": "ViewSet notices",
+    "method": "PATCH",
+    "url": "/notices/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:17.426100",
+    "test_name": "ViewSet notices",
+    "method": "PATCH",
+    "url": "/notices/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:17.470911",
+    "test_name": "ViewSet notices",
+    "method": "PATCH",
+    "url": "/notices/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:17.513972",
+    "test_name": "ViewSet notices",
+    "method": "PATCH",
+    "url": "/notices/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:17.556915",
+    "test_name": "ViewSet notices",
+    "method": "DELETE",
+    "url": "/notices/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:17.599958",
+    "test_name": "ViewSet notices",
+    "method": "DELETE",
+    "url": "/notices/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:17.643176",
+    "test_name": "ViewSet notices",
+    "method": "DELETE",
+    "url": "/notices/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:17.686861",
+    "test_name": "ViewSet notices",
+    "method": "DELETE",
+    "url": "/notices/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:17.729867",
+    "test_name": "ViewSet amenities",
+    "method": "GET",
+    "url": "/amenities/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:17.773927",
+    "test_name": "ViewSet amenities Detail",
+    "method": "GET",
+    "url": "/amenities/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:17.817879",
+    "test_name": "ViewSet amenities",
+    "method": "GET",
+    "url": "/amenities/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:17.861112",
+    "test_name": "ViewSet amenities Detail",
+    "method": "GET",
+    "url": "/amenities/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:17.905920",
+    "test_name": "ViewSet amenities",
+    "method": "GET",
+    "url": "/amenities/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:17.948899",
+    "test_name": "ViewSet amenities Detail",
+    "method": "GET",
+    "url": "/amenities/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:17.992160",
+    "test_name": "ViewSet amenities",
+    "method": "GET",
+    "url": "/amenities/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:18.036910",
+    "test_name": "ViewSet amenities Detail",
+    "method": "GET",
+    "url": "/amenities/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:18.079862",
+    "test_name": "ViewSet amenities",
+    "method": "POST",
+    "url": "/amenities/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:18.122978",
+    "test_name": "ViewSet amenities",
+    "method": "POST",
+    "url": "/amenities/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:18.165922",
+    "test_name": "ViewSet amenities",
+    "method": "POST",
+    "url": "/amenities/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:18.209210",
+    "test_name": "ViewSet amenities",
+    "method": "POST",
+    "url": "/amenities/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:18.253931",
+    "test_name": "ViewSet amenities",
+    "method": "PUT",
+    "url": "/amenities/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:18.296980",
+    "test_name": "ViewSet amenities",
+    "method": "PUT",
+    "url": "/amenities/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:18.340934",
+    "test_name": "ViewSet amenities",
+    "method": "PUT",
+    "url": "/amenities/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:18.384873",
+    "test_name": "ViewSet amenities",
+    "method": "PUT",
+    "url": "/amenities/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:18.428059",
+    "test_name": "ViewSet amenities",
+    "method": "PATCH",
+    "url": "/amenities/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:18.471944",
+    "test_name": "ViewSet amenities",
+    "method": "PATCH",
+    "url": "/amenities/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:18.514849",
+    "test_name": "ViewSet amenities",
+    "method": "PATCH",
+    "url": "/amenities/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:18.558027",
+    "test_name": "ViewSet amenities",
+    "method": "PATCH",
+    "url": "/amenities/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:18.601882",
+    "test_name": "ViewSet amenities",
+    "method": "DELETE",
+    "url": "/amenities/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:18.644874",
+    "test_name": "ViewSet amenities",
+    "method": "DELETE",
+    "url": "/amenities/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:18.687938",
+    "test_name": "ViewSet amenities",
+    "method": "DELETE",
+    "url": "/amenities/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:18.730871",
+    "test_name": "ViewSet amenities",
+    "method": "DELETE",
+    "url": "/amenities/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:18.776181",
+    "test_name": "ViewSet amenity-bookings",
+    "method": "GET",
+    "url": "/amenity-bookings/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:18.819937",
+    "test_name": "ViewSet amenity-bookings Detail",
+    "method": "GET",
+    "url": "/amenity-bookings/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:18.863164",
+    "test_name": "ViewSet amenity-bookings",
+    "method": "GET",
+    "url": "/amenity-bookings/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:18.905914",
+    "test_name": "ViewSet amenity-bookings Detail",
+    "method": "GET",
+    "url": "/amenity-bookings/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:18.949994",
+    "test_name": "ViewSet amenity-bookings",
+    "method": "GET",
+    "url": "/amenity-bookings/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:18.994039",
+    "test_name": "ViewSet amenity-bookings Detail",
+    "method": "GET",
+    "url": "/amenity-bookings/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:19.038912",
+    "test_name": "ViewSet amenity-bookings",
+    "method": "GET",
+    "url": "/amenity-bookings/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:19.081962",
+    "test_name": "ViewSet amenity-bookings Detail",
+    "method": "GET",
+    "url": "/amenity-bookings/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:19.124953",
+    "test_name": "ViewSet amenity-bookings",
+    "method": "POST",
+    "url": "/amenity-bookings/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:19.168876",
+    "test_name": "ViewSet amenity-bookings",
+    "method": "POST",
+    "url": "/amenity-bookings/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:19.211877",
+    "test_name": "ViewSet amenity-bookings",
+    "method": "POST",
+    "url": "/amenity-bookings/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:19.255927",
+    "test_name": "ViewSet amenity-bookings",
+    "method": "POST",
+    "url": "/amenity-bookings/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:19.298969",
+    "test_name": "ViewSet amenity-bookings",
+    "method": "PUT",
+    "url": "/amenity-bookings/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:19.341935",
+    "test_name": "ViewSet amenity-bookings",
+    "method": "PUT",
+    "url": "/amenity-bookings/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:19.385855",
+    "test_name": "ViewSet amenity-bookings",
+    "method": "PUT",
+    "url": "/amenity-bookings/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:19.428935",
+    "test_name": "ViewSet amenity-bookings",
+    "method": "PUT",
+    "url": "/amenity-bookings/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:19.471931",
+    "test_name": "ViewSet amenity-bookings",
+    "method": "PATCH",
+    "url": "/amenity-bookings/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:19.514986",
+    "test_name": "ViewSet amenity-bookings",
+    "method": "PATCH",
+    "url": "/amenity-bookings/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:19.557966",
+    "test_name": "ViewSet amenity-bookings",
+    "method": "PATCH",
+    "url": "/amenity-bookings/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:19.602970",
+    "test_name": "ViewSet amenity-bookings",
+    "method": "PATCH",
+    "url": "/amenity-bookings/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:19.646063",
+    "test_name": "ViewSet amenity-bookings",
+    "method": "DELETE",
+    "url": "/amenity-bookings/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:19.689930",
+    "test_name": "ViewSet amenity-bookings",
+    "method": "DELETE",
+    "url": "/amenity-bookings/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:19.732936",
+    "test_name": "ViewSet amenity-bookings",
+    "method": "DELETE",
+    "url": "/amenity-bookings/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:19.776212",
+    "test_name": "ViewSet amenity-bookings",
+    "method": "DELETE",
+    "url": "/amenity-bookings/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:19.820806",
+    "test_name": "ViewSet visitors",
+    "method": "GET",
+    "url": "/visitors/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:19.864892",
+    "test_name": "ViewSet visitors Detail",
+    "method": "GET",
+    "url": "/visitors/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:19.907789",
+    "test_name": "ViewSet visitors",
+    "method": "GET",
+    "url": "/visitors/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:19.951868",
+    "test_name": "ViewSet visitors Detail",
+    "method": "GET",
+    "url": "/visitors/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:19.995944",
+    "test_name": "ViewSet visitors",
+    "method": "GET",
+    "url": "/visitors/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:20.039914",
+    "test_name": "ViewSet visitors Detail",
+    "method": "GET",
+    "url": "/visitors/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:20.082914",
+    "test_name": "ViewSet visitors",
+    "method": "GET",
+    "url": "/visitors/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:20.126953",
+    "test_name": "ViewSet visitors Detail",
+    "method": "GET",
+    "url": "/visitors/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:20.171949",
+    "test_name": "ViewSet visitors",
+    "method": "POST",
+    "url": "/visitors/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:20.214927",
+    "test_name": "ViewSet visitors",
+    "method": "POST",
+    "url": "/visitors/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:20.257941",
+    "test_name": "ViewSet visitors",
+    "method": "POST",
+    "url": "/visitors/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:20.301868",
+    "test_name": "ViewSet visitors",
+    "method": "POST",
+    "url": "/visitors/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:20.344894",
+    "test_name": "ViewSet visitors",
+    "method": "PUT",
+    "url": "/visitors/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:20.388952",
+    "test_name": "ViewSet visitors",
+    "method": "PUT",
+    "url": "/visitors/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:20.432228",
+    "test_name": "ViewSet visitors",
+    "method": "PUT",
+    "url": "/visitors/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:20.480086",
+    "test_name": "ViewSet visitors",
+    "method": "PUT",
+    "url": "/visitors/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:20.526149",
+    "test_name": "ViewSet visitors",
+    "method": "PATCH",
+    "url": "/visitors/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:20.569916",
+    "test_name": "ViewSet visitors",
+    "method": "PATCH",
+    "url": "/visitors/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:20.612864",
+    "test_name": "ViewSet visitors",
+    "method": "PATCH",
+    "url": "/visitors/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:20.655959",
+    "test_name": "ViewSet visitors",
+    "method": "PATCH",
+    "url": "/visitors/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:20.699812",
+    "test_name": "ViewSet visitors",
+    "method": "DELETE",
+    "url": "/visitors/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:20.743024",
+    "test_name": "ViewSet visitors",
+    "method": "DELETE",
+    "url": "/visitors/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:20.786863",
+    "test_name": "ViewSet visitors",
+    "method": "DELETE",
+    "url": "/visitors/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:20.829860",
+    "test_name": "ViewSet visitors",
+    "method": "DELETE",
+    "url": "/visitors/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:20.873822",
+    "test_name": "ViewSet complaints",
+    "method": "GET",
+    "url": "/complaints/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:20.918923",
+    "test_name": "ViewSet complaints Detail",
+    "method": "GET",
+    "url": "/complaints/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:20.961868",
+    "test_name": "ViewSet complaints",
+    "method": "GET",
+    "url": "/complaints/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:21.004946",
+    "test_name": "ViewSet complaints Detail",
+    "method": "GET",
+    "url": "/complaints/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:21.047949",
+    "test_name": "ViewSet complaints",
+    "method": "GET",
+    "url": "/complaints/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:21.091015",
+    "test_name": "ViewSet complaints Detail",
+    "method": "GET",
+    "url": "/complaints/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:21.134946",
+    "test_name": "ViewSet complaints",
+    "method": "GET",
+    "url": "/complaints/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:21.177928",
+    "test_name": "ViewSet complaints Detail",
+    "method": "GET",
+    "url": "/complaints/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:21.220930",
+    "test_name": "ViewSet complaints",
+    "method": "POST",
+    "url": "/complaints/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:21.264930",
+    "test_name": "ViewSet complaints",
+    "method": "POST",
+    "url": "/complaints/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:21.308157",
+    "test_name": "ViewSet complaints",
+    "method": "POST",
+    "url": "/complaints/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:21.351965",
+    "test_name": "ViewSet complaints",
+    "method": "POST",
+    "url": "/complaints/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:21.394896",
+    "test_name": "ViewSet complaints",
+    "method": "PUT",
+    "url": "/complaints/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:21.438934",
+    "test_name": "ViewSet complaints",
+    "method": "PUT",
+    "url": "/complaints/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:21.482032",
+    "test_name": "ViewSet complaints",
+    "method": "PUT",
+    "url": "/complaints/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:21.524886",
+    "test_name": "ViewSet complaints",
+    "method": "PUT",
+    "url": "/complaints/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:21.568957",
+    "test_name": "ViewSet complaints",
+    "method": "PATCH",
+    "url": "/complaints/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:21.611907",
+    "test_name": "ViewSet complaints",
+    "method": "PATCH",
+    "url": "/complaints/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:21.654938",
+    "test_name": "ViewSet complaints",
+    "method": "PATCH",
+    "url": "/complaints/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:21.697949",
+    "test_name": "ViewSet complaints",
+    "method": "PATCH",
+    "url": "/complaints/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:21.740895",
+    "test_name": "ViewSet complaints",
+    "method": "DELETE",
+    "url": "/complaints/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:21.784880",
+    "test_name": "ViewSet complaints",
+    "method": "DELETE",
+    "url": "/complaints/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:21.827953",
+    "test_name": "ViewSet complaints",
+    "method": "DELETE",
+    "url": "/complaints/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:21.870914",
+    "test_name": "ViewSet complaints",
+    "method": "DELETE",
+    "url": "/complaints/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:21.894062",
+    "test_name": "ViewSet marketplace",
+    "method": "GET",
+    "url": "/marketplace/",
+    "role": "ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:21.916138",
+    "test_name": "ViewSet marketplace Detail",
+    "method": "GET",
+    "url": "/marketplace/1/",
+    "role": "ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:21.937437",
+    "test_name": "ViewSet marketplace",
+    "method": "GET",
+    "url": "/marketplace/",
+    "role": "SUB_ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:21.960628",
+    "test_name": "ViewSet marketplace Detail",
+    "method": "GET",
+    "url": "/marketplace/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:21.982077",
+    "test_name": "ViewSet marketplace",
+    "method": "GET",
+    "url": "/marketplace/",
+    "role": "MEMBER",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:22.003665",
+    "test_name": "ViewSet marketplace Detail",
+    "method": "GET",
+    "url": "/marketplace/1/",
+    "role": "MEMBER",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:22.024346",
+    "test_name": "ViewSet marketplace",
+    "method": "GET",
+    "url": "/marketplace/",
+    "role": "STAFF",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:22.047345",
+    "test_name": "ViewSet marketplace Detail",
+    "method": "GET",
+    "url": "/marketplace/1/",
+    "role": "STAFF",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:22.069777",
+    "test_name": "ViewSet marketplace",
+    "method": "POST",
+    "url": "/marketplace/",
+    "role": "ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:22.090778",
+    "test_name": "ViewSet marketplace",
+    "method": "POST",
+    "url": "/marketplace/",
+    "role": "SUB_ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:22.114115",
+    "test_name": "ViewSet marketplace",
+    "method": "POST",
+    "url": "/marketplace/",
+    "role": "MEMBER",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:22.138115",
+    "test_name": "ViewSet marketplace",
+    "method": "POST",
+    "url": "/marketplace/",
+    "role": "STAFF",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:22.162629",
+    "test_name": "ViewSet marketplace",
+    "method": "PUT",
+    "url": "/marketplace/1/",
+    "role": "ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:22.185467",
+    "test_name": "ViewSet marketplace",
+    "method": "PUT",
+    "url": "/marketplace/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:22.207206",
+    "test_name": "ViewSet marketplace",
+    "method": "PUT",
+    "url": "/marketplace/1/",
+    "role": "MEMBER",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:22.230340",
+    "test_name": "ViewSet marketplace",
+    "method": "PUT",
+    "url": "/marketplace/1/",
+    "role": "STAFF",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:22.251443",
+    "test_name": "ViewSet marketplace",
+    "method": "PATCH",
+    "url": "/marketplace/1/",
+    "role": "ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:22.272429",
+    "test_name": "ViewSet marketplace",
+    "method": "PATCH",
+    "url": "/marketplace/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:22.295453",
+    "test_name": "ViewSet marketplace",
+    "method": "PATCH",
+    "url": "/marketplace/1/",
+    "role": "MEMBER",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:22.317387",
+    "test_name": "ViewSet marketplace",
+    "method": "PATCH",
+    "url": "/marketplace/1/",
+    "role": "STAFF",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:22.338444",
+    "test_name": "ViewSet marketplace",
+    "method": "DELETE",
+    "url": "/marketplace/1/",
+    "role": "ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:22.360929",
+    "test_name": "ViewSet marketplace",
+    "method": "DELETE",
+    "url": "/marketplace/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:22.382466",
+    "test_name": "ViewSet marketplace",
+    "method": "DELETE",
+    "url": "/marketplace/1/",
+    "role": "MEMBER",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:22.404361",
+    "test_name": "ViewSet marketplace",
+    "method": "DELETE",
+    "url": "/marketplace/1/",
+    "role": "STAFF",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:22.425826",
+    "test_name": "ViewSet jobs",
+    "method": "GET",
+    "url": "/jobs/",
+    "role": "ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:22.448469",
+    "test_name": "ViewSet jobs Detail",
+    "method": "GET",
+    "url": "/jobs/1/",
+    "role": "ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:22.469813",
+    "test_name": "ViewSet jobs",
+    "method": "GET",
+    "url": "/jobs/",
+    "role": "SUB_ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:22.490479",
+    "test_name": "ViewSet jobs Detail",
+    "method": "GET",
+    "url": "/jobs/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:22.514712",
+    "test_name": "ViewSet jobs",
+    "method": "GET",
+    "url": "/jobs/",
+    "role": "MEMBER",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:22.536042",
+    "test_name": "ViewSet jobs Detail",
+    "method": "GET",
+    "url": "/jobs/1/",
+    "role": "MEMBER",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:22.556714",
+    "test_name": "ViewSet jobs",
+    "method": "GET",
+    "url": "/jobs/",
+    "role": "STAFF",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:22.579927",
+    "test_name": "ViewSet jobs Detail",
+    "method": "GET",
+    "url": "/jobs/1/",
+    "role": "STAFF",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:22.601498",
+    "test_name": "ViewSet jobs",
+    "method": "POST",
+    "url": "/jobs/",
+    "role": "ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:22.622801",
+    "test_name": "ViewSet jobs",
+    "method": "POST",
+    "url": "/jobs/",
+    "role": "SUB_ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:22.645010",
+    "test_name": "ViewSet jobs",
+    "method": "POST",
+    "url": "/jobs/",
+    "role": "MEMBER",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:22.667298",
+    "test_name": "ViewSet jobs",
+    "method": "POST",
+    "url": "/jobs/",
+    "role": "STAFF",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:22.688815",
+    "test_name": "ViewSet jobs",
+    "method": "PUT",
+    "url": "/jobs/1/",
+    "role": "ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:22.711140",
+    "test_name": "ViewSet jobs",
+    "method": "PUT",
+    "url": "/jobs/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:22.739160",
+    "test_name": "ViewSet jobs",
+    "method": "PUT",
+    "url": "/jobs/1/",
+    "role": "MEMBER",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:22.763251",
+    "test_name": "ViewSet jobs",
+    "method": "PUT",
+    "url": "/jobs/1/",
+    "role": "STAFF",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:22.784289",
+    "test_name": "ViewSet jobs",
+    "method": "PATCH",
+    "url": "/jobs/1/",
+    "role": "ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:22.810389",
+    "test_name": "ViewSet jobs",
+    "method": "PATCH",
+    "url": "/jobs/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:22.837612",
+    "test_name": "ViewSet jobs",
+    "method": "PATCH",
+    "url": "/jobs/1/",
+    "role": "MEMBER",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:22.863020",
+    "test_name": "ViewSet jobs",
+    "method": "PATCH",
+    "url": "/jobs/1/",
+    "role": "STAFF",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:22.885617",
+    "test_name": "ViewSet jobs",
+    "method": "DELETE",
+    "url": "/jobs/1/",
+    "role": "ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:22.908513",
+    "test_name": "ViewSet jobs",
+    "method": "DELETE",
+    "url": "/jobs/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:22.933239",
+    "test_name": "ViewSet jobs",
+    "method": "DELETE",
+    "url": "/jobs/1/",
+    "role": "MEMBER",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:22.956765",
+    "test_name": "ViewSet jobs",
+    "method": "DELETE",
+    "url": "/jobs/1/",
+    "role": "STAFF",
+    "status_code": 500,
+    "success": false,
+    "message": "Internal Server Error"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:23.000894",
+    "test_name": "ViewSet ad-banners",
+    "method": "GET",
+    "url": "/ad-banners/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:23.043961",
+    "test_name": "ViewSet ad-banners Detail",
+    "method": "GET",
+    "url": "/ad-banners/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:23.086940",
+    "test_name": "ViewSet ad-banners",
+    "method": "GET",
+    "url": "/ad-banners/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:23.130963",
+    "test_name": "ViewSet ad-banners Detail",
+    "method": "GET",
+    "url": "/ad-banners/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:23.173954",
+    "test_name": "ViewSet ad-banners",
+    "method": "GET",
+    "url": "/ad-banners/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:23.217871",
+    "test_name": "ViewSet ad-banners Detail",
+    "method": "GET",
+    "url": "/ad-banners/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:23.329254",
+    "test_name": "ViewSet ad-banners",
+    "method": "GET",
+    "url": "/ad-banners/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:23.373015",
+    "test_name": "ViewSet ad-banners Detail",
+    "method": "GET",
+    "url": "/ad-banners/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:23.418002",
+    "test_name": "ViewSet ad-banners",
+    "method": "POST",
+    "url": "/ad-banners/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:23.462282",
+    "test_name": "ViewSet ad-banners",
+    "method": "POST",
+    "url": "/ad-banners/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:23.505928",
+    "test_name": "ViewSet ad-banners",
+    "method": "POST",
+    "url": "/ad-banners/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:23.550075",
+    "test_name": "ViewSet ad-banners",
+    "method": "POST",
+    "url": "/ad-banners/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:23.593009",
+    "test_name": "ViewSet ad-banners",
+    "method": "PUT",
+    "url": "/ad-banners/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:23.636937",
+    "test_name": "ViewSet ad-banners",
+    "method": "PUT",
+    "url": "/ad-banners/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:23.680984",
+    "test_name": "ViewSet ad-banners",
+    "method": "PUT",
+    "url": "/ad-banners/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:23.723981",
+    "test_name": "ViewSet ad-banners",
+    "method": "PUT",
+    "url": "/ad-banners/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:23.767869",
+    "test_name": "ViewSet ad-banners",
+    "method": "PATCH",
+    "url": "/ad-banners/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:23.812214",
+    "test_name": "ViewSet ad-banners",
+    "method": "PATCH",
+    "url": "/ad-banners/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:23.854911",
+    "test_name": "ViewSet ad-banners",
+    "method": "PATCH",
+    "url": "/ad-banners/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:23.897942",
+    "test_name": "ViewSet ad-banners",
+    "method": "PATCH",
+    "url": "/ad-banners/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:23.940971",
+    "test_name": "ViewSet ad-banners",
+    "method": "DELETE",
+    "url": "/ad-banners/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:23.984937",
+    "test_name": "ViewSet ad-banners",
+    "method": "DELETE",
+    "url": "/ad-banners/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:24.028162",
+    "test_name": "ViewSet ad-banners",
+    "method": "DELETE",
+    "url": "/ad-banners/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:24.071936",
+    "test_name": "ViewSet ad-banners",
+    "method": "DELETE",
+    "url": "/ad-banners/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:24.114925",
+    "test_name": "ViewSet nearest-shops",
+    "method": "GET",
+    "url": "/nearest-shops/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:24.157928",
+    "test_name": "ViewSet nearest-shops Detail",
+    "method": "GET",
+    "url": "/nearest-shops/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:24.201997",
+    "test_name": "ViewSet nearest-shops",
+    "method": "GET",
+    "url": "/nearest-shops/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:24.245018",
+    "test_name": "ViewSet nearest-shops Detail",
+    "method": "GET",
+    "url": "/nearest-shops/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:24.288944",
+    "test_name": "ViewSet nearest-shops",
+    "method": "GET",
+    "url": "/nearest-shops/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:24.331934",
+    "test_name": "ViewSet nearest-shops Detail",
+    "method": "GET",
+    "url": "/nearest-shops/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:24.374977",
+    "test_name": "ViewSet nearest-shops",
+    "method": "GET",
+    "url": "/nearest-shops/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:24.418951",
+    "test_name": "ViewSet nearest-shops Detail",
+    "method": "GET",
+    "url": "/nearest-shops/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:24.462163",
+    "test_name": "ViewSet nearest-shops",
+    "method": "POST",
+    "url": "/nearest-shops/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:24.504913",
+    "test_name": "ViewSet nearest-shops",
+    "method": "POST",
+    "url": "/nearest-shops/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:24.547958",
+    "test_name": "ViewSet nearest-shops",
+    "method": "POST",
+    "url": "/nearest-shops/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:24.590945",
+    "test_name": "ViewSet nearest-shops",
+    "method": "POST",
+    "url": "/nearest-shops/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:24.635964",
+    "test_name": "ViewSet nearest-shops",
+    "method": "PUT",
+    "url": "/nearest-shops/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:24.679190",
+    "test_name": "ViewSet nearest-shops",
+    "method": "PUT",
+    "url": "/nearest-shops/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:24.722942",
+    "test_name": "ViewSet nearest-shops",
+    "method": "PUT",
+    "url": "/nearest-shops/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:24.766957",
+    "test_name": "ViewSet nearest-shops",
+    "method": "PUT",
+    "url": "/nearest-shops/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:24.810906",
+    "test_name": "ViewSet nearest-shops",
+    "method": "PATCH",
+    "url": "/nearest-shops/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:24.853928",
+    "test_name": "ViewSet nearest-shops",
+    "method": "PATCH",
+    "url": "/nearest-shops/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:24.897965",
+    "test_name": "ViewSet nearest-shops",
+    "method": "PATCH",
+    "url": "/nearest-shops/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:24.941858",
+    "test_name": "ViewSet nearest-shops",
+    "method": "PATCH",
+    "url": "/nearest-shops/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:24.985924",
+    "test_name": "ViewSet nearest-shops",
+    "method": "DELETE",
+    "url": "/nearest-shops/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:25.029869",
+    "test_name": "ViewSet nearest-shops",
+    "method": "DELETE",
+    "url": "/nearest-shops/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:25.072911",
+    "test_name": "ViewSet nearest-shops",
+    "method": "DELETE",
+    "url": "/nearest-shops/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:25.115904",
+    "test_name": "ViewSet nearest-shops",
+    "method": "DELETE",
+    "url": "/nearest-shops/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:25.159023",
+    "test_name": "ViewSet visit-passes",
+    "method": "GET",
+    "url": "/visit-passes/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:25.202988",
+    "test_name": "ViewSet visit-passes Detail",
+    "method": "GET",
+    "url": "/visit-passes/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:25.246068",
+    "test_name": "ViewSet visit-passes",
+    "method": "GET",
+    "url": "/visit-passes/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:25.289949",
+    "test_name": "ViewSet visit-passes Detail",
+    "method": "GET",
+    "url": "/visit-passes/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:25.332970",
+    "test_name": "ViewSet visit-passes",
+    "method": "GET",
+    "url": "/visit-passes/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:25.376273",
+    "test_name": "ViewSet visit-passes Detail",
+    "method": "GET",
+    "url": "/visit-passes/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:25.419998",
+    "test_name": "ViewSet visit-passes",
+    "method": "GET",
+    "url": "/visit-passes/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:25.463035",
+    "test_name": "ViewSet visit-passes Detail",
+    "method": "GET",
+    "url": "/visit-passes/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:25.505931",
+    "test_name": "ViewSet visit-passes",
+    "method": "POST",
+    "url": "/visit-passes/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:25.548973",
+    "test_name": "ViewSet visit-passes",
+    "method": "POST",
+    "url": "/visit-passes/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:25.592183",
+    "test_name": "ViewSet visit-passes",
+    "method": "POST",
+    "url": "/visit-passes/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:25.636960",
+    "test_name": "ViewSet visit-passes",
+    "method": "POST",
+    "url": "/visit-passes/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:25.679871",
+    "test_name": "ViewSet visit-passes",
+    "method": "PUT",
+    "url": "/visit-passes/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:25.723055",
+    "test_name": "ViewSet visit-passes",
+    "method": "PUT",
+    "url": "/visit-passes/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:25.765923",
+    "test_name": "ViewSet visit-passes",
+    "method": "PUT",
+    "url": "/visit-passes/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:25.809194",
+    "test_name": "ViewSet visit-passes",
+    "method": "PUT",
+    "url": "/visit-passes/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:25.852967",
+    "test_name": "ViewSet visit-passes",
+    "method": "PATCH",
+    "url": "/visit-passes/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:25.896021",
+    "test_name": "ViewSet visit-passes",
+    "method": "PATCH",
+    "url": "/visit-passes/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:25.938949",
+    "test_name": "ViewSet visit-passes",
+    "method": "PATCH",
+    "url": "/visit-passes/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:25.981951",
+    "test_name": "ViewSet visit-passes",
+    "method": "PATCH",
+    "url": "/visit-passes/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:26.024784",
+    "test_name": "ViewSet visit-passes",
+    "method": "DELETE",
+    "url": "/visit-passes/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:26.068878",
+    "test_name": "ViewSet visit-passes",
+    "method": "DELETE",
+    "url": "/visit-passes/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:26.113022",
+    "test_name": "ViewSet visit-passes",
+    "method": "DELETE",
+    "url": "/visit-passes/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:26.156919",
+    "test_name": "ViewSet visit-passes",
+    "method": "DELETE",
+    "url": "/visit-passes/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:26.199982",
+    "test_name": "ViewSet pre-approved-entries",
+    "method": "GET",
+    "url": "/pre-approved-entries/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:26.243049",
+    "test_name": "ViewSet pre-approved-entries Detail",
+    "method": "GET",
+    "url": "/pre-approved-entries/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:26.286942",
+    "test_name": "ViewSet pre-approved-entries",
+    "method": "GET",
+    "url": "/pre-approved-entries/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:26.329866",
+    "test_name": "ViewSet pre-approved-entries Detail",
+    "method": "GET",
+    "url": "/pre-approved-entries/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:26.373958",
+    "test_name": "ViewSet pre-approved-entries",
+    "method": "GET",
+    "url": "/pre-approved-entries/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:26.416989",
+    "test_name": "ViewSet pre-approved-entries Detail",
+    "method": "GET",
+    "url": "/pre-approved-entries/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:26.461075",
+    "test_name": "ViewSet pre-approved-entries",
+    "method": "GET",
+    "url": "/pre-approved-entries/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:26.504926",
+    "test_name": "ViewSet pre-approved-entries Detail",
+    "method": "GET",
+    "url": "/pre-approved-entries/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:26.547984",
+    "test_name": "ViewSet pre-approved-entries",
+    "method": "POST",
+    "url": "/pre-approved-entries/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:26.590959",
+    "test_name": "ViewSet pre-approved-entries",
+    "method": "POST",
+    "url": "/pre-approved-entries/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:26.634818",
+    "test_name": "ViewSet pre-approved-entries",
+    "method": "POST",
+    "url": "/pre-approved-entries/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:26.677878",
+    "test_name": "ViewSet pre-approved-entries",
+    "method": "POST",
+    "url": "/pre-approved-entries/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:26.721864",
+    "test_name": "ViewSet pre-approved-entries",
+    "method": "PUT",
+    "url": "/pre-approved-entries/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:26.764952",
+    "test_name": "ViewSet pre-approved-entries",
+    "method": "PUT",
+    "url": "/pre-approved-entries/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:26.807944",
+    "test_name": "ViewSet pre-approved-entries",
+    "method": "PUT",
+    "url": "/pre-approved-entries/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:26.851969",
+    "test_name": "ViewSet pre-approved-entries",
+    "method": "PUT",
+    "url": "/pre-approved-entries/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:26.895094",
+    "test_name": "ViewSet pre-approved-entries",
+    "method": "PATCH",
+    "url": "/pre-approved-entries/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:26.940066",
+    "test_name": "ViewSet pre-approved-entries",
+    "method": "PATCH",
+    "url": "/pre-approved-entries/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:26.984415",
+    "test_name": "ViewSet pre-approved-entries",
+    "method": "PATCH",
+    "url": "/pre-approved-entries/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:27.031019",
+    "test_name": "ViewSet pre-approved-entries",
+    "method": "PATCH",
+    "url": "/pre-approved-entries/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:27.075382",
+    "test_name": "ViewSet pre-approved-entries",
+    "method": "DELETE",
+    "url": "/pre-approved-entries/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:27.119914",
+    "test_name": "ViewSet pre-approved-entries",
+    "method": "DELETE",
+    "url": "/pre-approved-entries/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:27.162879",
+    "test_name": "ViewSet pre-approved-entries",
+    "method": "DELETE",
+    "url": "/pre-approved-entries/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:27.205912",
+    "test_name": "ViewSet pre-approved-entries",
+    "method": "DELETE",
+    "url": "/pre-approved-entries/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:27.250947",
+    "test_name": "ViewSet registration-requests",
+    "method": "GET",
+    "url": "/registration-requests/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:27.294003",
+    "test_name": "ViewSet registration-requests Detail",
+    "method": "GET",
+    "url": "/registration-requests/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:27.337919",
+    "test_name": "ViewSet registration-requests",
+    "method": "GET",
+    "url": "/registration-requests/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:27.380948",
+    "test_name": "ViewSet registration-requests Detail",
+    "method": "GET",
+    "url": "/registration-requests/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:27.423939",
+    "test_name": "ViewSet registration-requests",
+    "method": "GET",
+    "url": "/registration-requests/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:27.467834",
+    "test_name": "ViewSet registration-requests Detail",
+    "method": "GET",
+    "url": "/registration-requests/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:27.511090",
+    "test_name": "ViewSet registration-requests",
+    "method": "GET",
+    "url": "/registration-requests/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:27.554949",
+    "test_name": "ViewSet registration-requests Detail",
+    "method": "GET",
+    "url": "/registration-requests/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:27.597979",
+    "test_name": "ViewSet registration-requests",
+    "method": "POST",
+    "url": "/registration-requests/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:27.640923",
+    "test_name": "ViewSet registration-requests",
+    "method": "POST",
+    "url": "/registration-requests/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:27.685850",
+    "test_name": "ViewSet registration-requests",
+    "method": "POST",
+    "url": "/registration-requests/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:27.729027",
+    "test_name": "ViewSet registration-requests",
+    "method": "POST",
+    "url": "/registration-requests/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:27.771921",
+    "test_name": "ViewSet registration-requests",
+    "method": "PUT",
+    "url": "/registration-requests/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:27.816011",
+    "test_name": "ViewSet registration-requests",
+    "method": "PUT",
+    "url": "/registration-requests/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:27.859093",
+    "test_name": "ViewSet registration-requests",
+    "method": "PUT",
+    "url": "/registration-requests/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:27.902938",
+    "test_name": "ViewSet registration-requests",
+    "method": "PUT",
+    "url": "/registration-requests/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:27.945893",
+    "test_name": "ViewSet registration-requests",
+    "method": "PATCH",
+    "url": "/registration-requests/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:27.988934",
+    "test_name": "ViewSet registration-requests",
+    "method": "PATCH",
+    "url": "/registration-requests/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:28.031970",
+    "test_name": "ViewSet registration-requests",
+    "method": "PATCH",
+    "url": "/registration-requests/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:28.075216",
+    "test_name": "ViewSet registration-requests",
+    "method": "PATCH",
+    "url": "/registration-requests/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:28.119937",
+    "test_name": "ViewSet registration-requests",
+    "method": "DELETE",
+    "url": "/registration-requests/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:28.162989",
+    "test_name": "ViewSet registration-requests",
+    "method": "DELETE",
+    "url": "/registration-requests/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:28.205981",
+    "test_name": "ViewSet registration-requests",
+    "method": "DELETE",
+    "url": "/registration-requests/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:28.248980",
+    "test_name": "ViewSet registration-requests",
+    "method": "DELETE",
+    "url": "/registration-requests/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:28.293159",
+    "test_name": "ViewSet users",
+    "method": "GET",
+    "url": "/users/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:28.336941",
+    "test_name": "ViewSet users Detail",
+    "method": "GET",
+    "url": "/users/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:28.379993",
+    "test_name": "ViewSet users",
+    "method": "GET",
+    "url": "/users/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:28.422926",
+    "test_name": "ViewSet users Detail",
+    "method": "GET",
+    "url": "/users/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:28.465931",
+    "test_name": "ViewSet users",
+    "method": "GET",
+    "url": "/users/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:28.509218",
+    "test_name": "ViewSet users Detail",
+    "method": "GET",
+    "url": "/users/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:28.552953",
+    "test_name": "ViewSet users",
+    "method": "GET",
+    "url": "/users/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:28.596139",
+    "test_name": "ViewSet users Detail",
+    "method": "GET",
+    "url": "/users/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:28.638970",
+    "test_name": "ViewSet users",
+    "method": "POST",
+    "url": "/users/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:28.681971",
+    "test_name": "ViewSet users",
+    "method": "POST",
+    "url": "/users/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:28.726059",
+    "test_name": "ViewSet users",
+    "method": "POST",
+    "url": "/users/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:28.770947",
+    "test_name": "ViewSet users",
+    "method": "POST",
+    "url": "/users/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:28.813991",
+    "test_name": "ViewSet users",
+    "method": "PUT",
+    "url": "/users/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:28.856931",
+    "test_name": "ViewSet users",
+    "method": "PUT",
+    "url": "/users/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:28.901092",
+    "test_name": "ViewSet users",
+    "method": "PUT",
+    "url": "/users/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:28.945094",
+    "test_name": "ViewSet users",
+    "method": "PUT",
+    "url": "/users/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:28.988983",
+    "test_name": "ViewSet users",
+    "method": "PATCH",
+    "url": "/users/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:29.033015",
+    "test_name": "ViewSet users",
+    "method": "PATCH",
+    "url": "/users/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:29.076039",
+    "test_name": "ViewSet users",
+    "method": "PATCH",
+    "url": "/users/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:29.119927",
+    "test_name": "ViewSet users",
+    "method": "PATCH",
+    "url": "/users/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:29.163055",
+    "test_name": "ViewSet users",
+    "method": "DELETE",
+    "url": "/users/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:29.206940",
+    "test_name": "ViewSet users",
+    "method": "DELETE",
+    "url": "/users/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:29.249971",
+    "test_name": "ViewSet users",
+    "method": "DELETE",
+    "url": "/users/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:29.292914",
+    "test_name": "ViewSet users",
+    "method": "DELETE",
+    "url": "/users/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:29.336918",
+    "test_name": "ViewSet permissions",
+    "method": "GET",
+    "url": "/permissions/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:29.379821",
+    "test_name": "ViewSet permissions Detail",
+    "method": "GET",
+    "url": "/permissions/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:29.423927",
+    "test_name": "ViewSet permissions",
+    "method": "GET",
+    "url": "/permissions/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:29.467867",
+    "test_name": "ViewSet permissions Detail",
+    "method": "GET",
+    "url": "/permissions/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:29.511198",
+    "test_name": "ViewSet permissions",
+    "method": "GET",
+    "url": "/permissions/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:29.554920",
+    "test_name": "ViewSet permissions Detail",
+    "method": "GET",
+    "url": "/permissions/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:29.598000",
+    "test_name": "ViewSet permissions",
+    "method": "GET",
+    "url": "/permissions/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:29.640945",
+    "test_name": "ViewSet permissions Detail",
+    "method": "GET",
+    "url": "/permissions/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:29.684866",
+    "test_name": "ViewSet permissions",
+    "method": "POST",
+    "url": "/permissions/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:29.727988",
+    "test_name": "ViewSet permissions",
+    "method": "POST",
+    "url": "/permissions/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:29.771944",
+    "test_name": "ViewSet permissions",
+    "method": "POST",
+    "url": "/permissions/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:29.814980",
+    "test_name": "ViewSet permissions",
+    "method": "POST",
+    "url": "/permissions/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:29.857939",
+    "test_name": "ViewSet permissions",
+    "method": "PUT",
+    "url": "/permissions/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:29.901931",
+    "test_name": "ViewSet permissions",
+    "method": "PUT",
+    "url": "/permissions/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:29.945386",
+    "test_name": "ViewSet permissions",
+    "method": "PUT",
+    "url": "/permissions/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:29.988968",
+    "test_name": "ViewSet permissions",
+    "method": "PUT",
+    "url": "/permissions/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:30.031961",
+    "test_name": "ViewSet permissions",
+    "method": "PATCH",
+    "url": "/permissions/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:30.076227",
+    "test_name": "ViewSet permissions",
+    "method": "PATCH",
+    "url": "/permissions/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:30.120947",
+    "test_name": "ViewSet permissions",
+    "method": "PATCH",
+    "url": "/permissions/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:30.163946",
+    "test_name": "ViewSet permissions",
+    "method": "PATCH",
+    "url": "/permissions/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:30.206952",
+    "test_name": "ViewSet permissions",
+    "method": "DELETE",
+    "url": "/permissions/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:30.249944",
+    "test_name": "ViewSet permissions",
+    "method": "DELETE",
+    "url": "/permissions/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:30.293023",
+    "test_name": "ViewSet permissions",
+    "method": "DELETE",
+    "url": "/permissions/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:30.338933",
+    "test_name": "ViewSet permissions",
+    "method": "DELETE",
+    "url": "/permissions/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:30.381974",
+    "test_name": "ViewSet user-permissions",
+    "method": "GET",
+    "url": "/user-permissions/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:30.426271",
+    "test_name": "ViewSet user-permissions Detail",
+    "method": "GET",
+    "url": "/user-permissions/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:30.471985",
+    "test_name": "ViewSet user-permissions",
+    "method": "GET",
+    "url": "/user-permissions/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:30.514997",
+    "test_name": "ViewSet user-permissions Detail",
+    "method": "GET",
+    "url": "/user-permissions/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:30.560097",
+    "test_name": "ViewSet user-permissions",
+    "method": "GET",
+    "url": "/user-permissions/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:30.603940",
+    "test_name": "ViewSet user-permissions Detail",
+    "method": "GET",
+    "url": "/user-permissions/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:30.646858",
+    "test_name": "ViewSet user-permissions",
+    "method": "GET",
+    "url": "/user-permissions/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:30.689914",
+    "test_name": "ViewSet user-permissions Detail",
+    "method": "GET",
+    "url": "/user-permissions/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:30.733968",
+    "test_name": "ViewSet user-permissions",
+    "method": "POST",
+    "url": "/user-permissions/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:30.777884",
+    "test_name": "ViewSet user-permissions",
+    "method": "POST",
+    "url": "/user-permissions/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:30.820911",
+    "test_name": "ViewSet user-permissions",
+    "method": "POST",
+    "url": "/user-permissions/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:30.863946",
+    "test_name": "ViewSet user-permissions",
+    "method": "POST",
+    "url": "/user-permissions/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:30.906885",
+    "test_name": "ViewSet user-permissions",
+    "method": "PUT",
+    "url": "/user-permissions/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:30.949842",
+    "test_name": "ViewSet user-permissions",
+    "method": "PUT",
+    "url": "/user-permissions/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:30.993913",
+    "test_name": "ViewSet user-permissions",
+    "method": "PUT",
+    "url": "/user-permissions/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:31.039053",
+    "test_name": "ViewSet user-permissions",
+    "method": "PUT",
+    "url": "/user-permissions/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:31.081895",
+    "test_name": "ViewSet user-permissions",
+    "method": "PATCH",
+    "url": "/user-permissions/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:31.126397",
+    "test_name": "ViewSet user-permissions",
+    "method": "PATCH",
+    "url": "/user-permissions/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:31.170910",
+    "test_name": "ViewSet user-permissions",
+    "method": "PATCH",
+    "url": "/user-permissions/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:31.214097",
+    "test_name": "ViewSet user-permissions",
+    "method": "PATCH",
+    "url": "/user-permissions/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:31.257946",
+    "test_name": "ViewSet user-permissions",
+    "method": "DELETE",
+    "url": "/user-permissions/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:31.302985",
+    "test_name": "ViewSet user-permissions",
+    "method": "DELETE",
+    "url": "/user-permissions/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:31.346861",
+    "test_name": "ViewSet user-permissions",
+    "method": "DELETE",
+    "url": "/user-permissions/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:31.389944",
+    "test_name": "ViewSet user-permissions",
+    "method": "DELETE",
+    "url": "/user-permissions/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:31.432877",
+    "test_name": "ViewSet staff-profiles",
+    "method": "GET",
+    "url": "/staff-profiles/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:31.476274",
+    "test_name": "ViewSet staff-profiles Detail",
+    "method": "GET",
+    "url": "/staff-profiles/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:31.520950",
+    "test_name": "ViewSet staff-profiles",
+    "method": "GET",
+    "url": "/staff-profiles/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:31.565064",
+    "test_name": "ViewSet staff-profiles Detail",
+    "method": "GET",
+    "url": "/staff-profiles/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:31.609199",
+    "test_name": "ViewSet staff-profiles",
+    "method": "GET",
+    "url": "/staff-profiles/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:31.653949",
+    "test_name": "ViewSet staff-profiles Detail",
+    "method": "GET",
+    "url": "/staff-profiles/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:31.697038",
+    "test_name": "ViewSet staff-profiles",
+    "method": "GET",
+    "url": "/staff-profiles/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:31.739928",
+    "test_name": "ViewSet staff-profiles Detail",
+    "method": "GET",
+    "url": "/staff-profiles/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:31.783082",
+    "test_name": "ViewSet staff-profiles",
+    "method": "POST",
+    "url": "/staff-profiles/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:31.826178",
+    "test_name": "ViewSet staff-profiles",
+    "method": "POST",
+    "url": "/staff-profiles/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:31.870009",
+    "test_name": "ViewSet staff-profiles",
+    "method": "POST",
+    "url": "/staff-profiles/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:31.913169",
+    "test_name": "ViewSet staff-profiles",
+    "method": "POST",
+    "url": "/staff-profiles/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:31.956955",
+    "test_name": "ViewSet staff-profiles",
+    "method": "PUT",
+    "url": "/staff-profiles/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:32.000937",
+    "test_name": "ViewSet staff-profiles",
+    "method": "PUT",
+    "url": "/staff-profiles/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:32.043943",
+    "test_name": "ViewSet staff-profiles",
+    "method": "PUT",
+    "url": "/staff-profiles/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:32.088935",
+    "test_name": "ViewSet staff-profiles",
+    "method": "PUT",
+    "url": "/staff-profiles/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:32.131915",
+    "test_name": "ViewSet staff-profiles",
+    "method": "PATCH",
+    "url": "/staff-profiles/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:32.176180",
+    "test_name": "ViewSet staff-profiles",
+    "method": "PATCH",
+    "url": "/staff-profiles/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:32.220936",
+    "test_name": "ViewSet staff-profiles",
+    "method": "PATCH",
+    "url": "/staff-profiles/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:32.264072",
+    "test_name": "ViewSet staff-profiles",
+    "method": "PATCH",
+    "url": "/staff-profiles/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:32.306926",
+    "test_name": "ViewSet staff-profiles",
+    "method": "DELETE",
+    "url": "/staff-profiles/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:32.351013",
+    "test_name": "ViewSet staff-profiles",
+    "method": "DELETE",
+    "url": "/staff-profiles/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:32.393838",
+    "test_name": "ViewSet staff-profiles",
+    "method": "DELETE",
+    "url": "/staff-profiles/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:32.436990",
+    "test_name": "ViewSet staff-profiles",
+    "method": "DELETE",
+    "url": "/staff-profiles/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:32.480116",
+    "test_name": "ViewSet staff-documents",
+    "method": "GET",
+    "url": "/staff-documents/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:32.524919",
+    "test_name": "ViewSet staff-documents Detail",
+    "method": "GET",
+    "url": "/staff-documents/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:32.569983",
+    "test_name": "ViewSet staff-documents",
+    "method": "GET",
+    "url": "/staff-documents/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:32.612966",
+    "test_name": "ViewSet staff-documents Detail",
+    "method": "GET",
+    "url": "/staff-documents/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:32.657979",
+    "test_name": "ViewSet staff-documents",
+    "method": "GET",
+    "url": "/staff-documents/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:32.702971",
+    "test_name": "ViewSet staff-documents Detail",
+    "method": "GET",
+    "url": "/staff-documents/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:32.746940",
+    "test_name": "ViewSet staff-documents",
+    "method": "GET",
+    "url": "/staff-documents/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:32.790012",
+    "test_name": "ViewSet staff-documents Detail",
+    "method": "GET",
+    "url": "/staff-documents/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:32.833853",
+    "test_name": "ViewSet staff-documents",
+    "method": "POST",
+    "url": "/staff-documents/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:32.876832",
+    "test_name": "ViewSet staff-documents",
+    "method": "POST",
+    "url": "/staff-documents/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:32.919938",
+    "test_name": "ViewSet staff-documents",
+    "method": "POST",
+    "url": "/staff-documents/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:32.962812",
+    "test_name": "ViewSet staff-documents",
+    "method": "POST",
+    "url": "/staff-documents/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:33.006935",
+    "test_name": "ViewSet staff-documents",
+    "method": "PUT",
+    "url": "/staff-documents/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:33.051948",
+    "test_name": "ViewSet staff-documents",
+    "method": "PUT",
+    "url": "/staff-documents/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:33.095002",
+    "test_name": "ViewSet staff-documents",
+    "method": "PUT",
+    "url": "/staff-documents/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:33.139943",
+    "test_name": "ViewSet staff-documents",
+    "method": "PUT",
+    "url": "/staff-documents/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:33.183972",
+    "test_name": "ViewSet staff-documents",
+    "method": "PATCH",
+    "url": "/staff-documents/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:33.227006",
+    "test_name": "ViewSet staff-documents",
+    "method": "PATCH",
+    "url": "/staff-documents/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:33.271932",
+    "test_name": "ViewSet staff-documents",
+    "method": "PATCH",
+    "url": "/staff-documents/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:33.314935",
+    "test_name": "ViewSet staff-documents",
+    "method": "PATCH",
+    "url": "/staff-documents/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:33.359129",
+    "test_name": "ViewSet staff-documents",
+    "method": "DELETE",
+    "url": "/staff-documents/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:33.402946",
+    "test_name": "ViewSet staff-documents",
+    "method": "DELETE",
+    "url": "/staff-documents/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:33.445907",
+    "test_name": "ViewSet staff-documents",
+    "method": "DELETE",
+    "url": "/staff-documents/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:33.488947",
+    "test_name": "ViewSet staff-documents",
+    "method": "DELETE",
+    "url": "/staff-documents/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:33.531965",
+    "test_name": "ViewSet society-photos",
+    "method": "GET",
+    "url": "/society-photos/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:33.577118",
+    "test_name": "ViewSet society-photos Detail",
+    "method": "GET",
+    "url": "/society-photos/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:33.620955",
+    "test_name": "ViewSet society-photos",
+    "method": "GET",
+    "url": "/society-photos/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:33.663924",
+    "test_name": "ViewSet society-photos Detail",
+    "method": "GET",
+    "url": "/society-photos/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:33.706929",
+    "test_name": "ViewSet society-photos",
+    "method": "GET",
+    "url": "/society-photos/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:33.750801",
+    "test_name": "ViewSet society-photos Detail",
+    "method": "GET",
+    "url": "/society-photos/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:33.794205",
+    "test_name": "ViewSet society-photos",
+    "method": "GET",
+    "url": "/society-photos/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:33.838925",
+    "test_name": "ViewSet society-photos Detail",
+    "method": "GET",
+    "url": "/society-photos/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:33.882035",
+    "test_name": "ViewSet society-photos",
+    "method": "POST",
+    "url": "/society-photos/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:33.926189",
+    "test_name": "ViewSet society-photos",
+    "method": "POST",
+    "url": "/society-photos/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:33.969951",
+    "test_name": "ViewSet society-photos",
+    "method": "POST",
+    "url": "/society-photos/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:34.012875",
+    "test_name": "ViewSet society-photos",
+    "method": "POST",
+    "url": "/society-photos/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:34.055842",
+    "test_name": "ViewSet society-photos",
+    "method": "PUT",
+    "url": "/society-photos/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:34.100911",
+    "test_name": "ViewSet society-photos",
+    "method": "PUT",
+    "url": "/society-photos/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:34.145271",
+    "test_name": "ViewSet society-photos",
+    "method": "PUT",
+    "url": "/society-photos/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:34.187918",
+    "test_name": "ViewSet society-photos",
+    "method": "PUT",
+    "url": "/society-photos/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:34.230925",
+    "test_name": "ViewSet society-photos",
+    "method": "PATCH",
+    "url": "/society-photos/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:34.273957",
+    "test_name": "ViewSet society-photos",
+    "method": "PATCH",
+    "url": "/society-photos/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:34.318939",
+    "test_name": "ViewSet society-photos",
+    "method": "PATCH",
+    "url": "/society-photos/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:34.362193",
+    "test_name": "ViewSet society-photos",
+    "method": "PATCH",
+    "url": "/society-photos/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:34.406959",
+    "test_name": "ViewSet society-photos",
+    "method": "DELETE",
+    "url": "/society-photos/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:34.450813",
+    "test_name": "ViewSet society-photos",
+    "method": "DELETE",
+    "url": "/society-photos/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:34.494036",
+    "test_name": "ViewSet society-photos",
+    "method": "DELETE",
+    "url": "/society-photos/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:34.537953",
+    "test_name": "ViewSet society-photos",
+    "method": "DELETE",
+    "url": "/society-photos/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:34.580892",
+    "test_name": "ViewSet society-documents",
+    "method": "GET",
+    "url": "/society-documents/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:34.624938",
+    "test_name": "ViewSet society-documents Detail",
+    "method": "GET",
+    "url": "/society-documents/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:34.668890",
+    "test_name": "ViewSet society-documents",
+    "method": "GET",
+    "url": "/society-documents/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:34.712258",
+    "test_name": "ViewSet society-documents Detail",
+    "method": "GET",
+    "url": "/society-documents/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:34.755933",
+    "test_name": "ViewSet society-documents",
+    "method": "GET",
+    "url": "/society-documents/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:34.800915",
+    "test_name": "ViewSet society-documents Detail",
+    "method": "GET",
+    "url": "/society-documents/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:34.844043",
+    "test_name": "ViewSet society-documents",
+    "method": "GET",
+    "url": "/society-documents/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:34.888932",
+    "test_name": "ViewSet society-documents Detail",
+    "method": "GET",
+    "url": "/society-documents/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:34.931967",
+    "test_name": "ViewSet society-documents",
+    "method": "POST",
+    "url": "/society-documents/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:34.976121",
+    "test_name": "ViewSet society-documents",
+    "method": "POST",
+    "url": "/society-documents/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:35.019864",
+    "test_name": "ViewSet society-documents",
+    "method": "POST",
+    "url": "/society-documents/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:35.062883",
+    "test_name": "ViewSet society-documents",
+    "method": "POST",
+    "url": "/society-documents/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:35.107919",
+    "test_name": "ViewSet society-documents",
+    "method": "PUT",
+    "url": "/society-documents/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:35.151815",
+    "test_name": "ViewSet society-documents",
+    "method": "PUT",
+    "url": "/society-documents/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:35.195246",
+    "test_name": "ViewSet society-documents",
+    "method": "PUT",
+    "url": "/society-documents/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:35.238964",
+    "test_name": "ViewSet society-documents",
+    "method": "PUT",
+    "url": "/society-documents/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:35.282991",
+    "test_name": "ViewSet society-documents",
+    "method": "PATCH",
+    "url": "/society-documents/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:35.326109",
+    "test_name": "ViewSet society-documents",
+    "method": "PATCH",
+    "url": "/society-documents/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:35.370932",
+    "test_name": "ViewSet society-documents",
+    "method": "PATCH",
+    "url": "/society-documents/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:35.413821",
+    "test_name": "ViewSet society-documents",
+    "method": "PATCH",
+    "url": "/society-documents/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:35.458052",
+    "test_name": "ViewSet society-documents",
+    "method": "DELETE",
+    "url": "/society-documents/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:35.503930",
+    "test_name": "ViewSet society-documents",
+    "method": "DELETE",
+    "url": "/society-documents/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:35.546809",
+    "test_name": "ViewSet society-documents",
+    "method": "DELETE",
+    "url": "/society-documents/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:35.589958",
+    "test_name": "ViewSet society-documents",
+    "method": "DELETE",
+    "url": "/society-documents/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:35.634939",
+    "test_name": "ViewSet society-facilities",
+    "method": "GET",
+    "url": "/society-facilities/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:35.677993",
+    "test_name": "ViewSet society-facilities Detail",
+    "method": "GET",
+    "url": "/society-facilities/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:35.721941",
+    "test_name": "ViewSet society-facilities",
+    "method": "GET",
+    "url": "/society-facilities/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:35.764927",
+    "test_name": "ViewSet society-facilities Detail",
+    "method": "GET",
+    "url": "/society-facilities/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:35.809385",
+    "test_name": "ViewSet society-facilities",
+    "method": "GET",
+    "url": "/society-facilities/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:35.853926",
+    "test_name": "ViewSet society-facilities Detail",
+    "method": "GET",
+    "url": "/society-facilities/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:35.896873",
+    "test_name": "ViewSet society-facilities",
+    "method": "GET",
+    "url": "/society-facilities/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:35.939931",
+    "test_name": "ViewSet society-facilities Detail",
+    "method": "GET",
+    "url": "/society-facilities/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:35.983936",
+    "test_name": "ViewSet society-facilities",
+    "method": "POST",
+    "url": "/society-facilities/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:36.027097",
+    "test_name": "ViewSet society-facilities",
+    "method": "POST",
+    "url": "/society-facilities/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:36.070949",
+    "test_name": "ViewSet society-facilities",
+    "method": "POST",
+    "url": "/society-facilities/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:36.113935",
+    "test_name": "ViewSet society-facilities",
+    "method": "POST",
+    "url": "/society-facilities/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:36.159185",
+    "test_name": "ViewSet society-facilities",
+    "method": "PUT",
+    "url": "/society-facilities/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:36.203941",
+    "test_name": "ViewSet society-facilities",
+    "method": "PUT",
+    "url": "/society-facilities/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:36.246878",
+    "test_name": "ViewSet society-facilities",
+    "method": "PUT",
+    "url": "/society-facilities/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:36.291026",
+    "test_name": "ViewSet society-facilities",
+    "method": "PUT",
+    "url": "/society-facilities/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:36.336841",
+    "test_name": "ViewSet society-facilities",
+    "method": "PATCH",
+    "url": "/society-facilities/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:36.379894",
+    "test_name": "ViewSet society-facilities",
+    "method": "PATCH",
+    "url": "/society-facilities/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:36.424095",
+    "test_name": "ViewSet society-facilities",
+    "method": "PATCH",
+    "url": "/society-facilities/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:36.468928",
+    "test_name": "ViewSet society-facilities",
+    "method": "PATCH",
+    "url": "/society-facilities/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:36.511991",
+    "test_name": "ViewSet society-facilities",
+    "method": "DELETE",
+    "url": "/society-facilities/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:36.555858",
+    "test_name": "ViewSet society-facilities",
+    "method": "DELETE",
+    "url": "/society-facilities/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:36.598927",
+    "test_name": "ViewSet society-facilities",
+    "method": "DELETE",
+    "url": "/society-facilities/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:36.642163",
+    "test_name": "ViewSet society-facilities",
+    "method": "DELETE",
+    "url": "/society-facilities/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:36.687923",
+    "test_name": "ViewSet flat-photos",
+    "method": "GET",
+    "url": "/flat-photos/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:36.730833",
+    "test_name": "ViewSet flat-photos Detail",
+    "method": "GET",
+    "url": "/flat-photos/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:36.773961",
+    "test_name": "ViewSet flat-photos",
+    "method": "GET",
+    "url": "/flat-photos/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:36.817872",
+    "test_name": "ViewSet flat-photos Detail",
+    "method": "GET",
+    "url": "/flat-photos/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:36.861095",
+    "test_name": "ViewSet flat-photos",
+    "method": "GET",
+    "url": "/flat-photos/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:36.906008",
+    "test_name": "ViewSet flat-photos Detail",
+    "method": "GET",
+    "url": "/flat-photos/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:36.950067",
+    "test_name": "ViewSet flat-photos",
+    "method": "GET",
+    "url": "/flat-photos/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:36.993083",
+    "test_name": "ViewSet flat-photos Detail",
+    "method": "GET",
+    "url": "/flat-photos/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:37.037932",
+    "test_name": "ViewSet flat-photos",
+    "method": "POST",
+    "url": "/flat-photos/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:37.080870",
+    "test_name": "ViewSet flat-photos",
+    "method": "POST",
+    "url": "/flat-photos/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:37.126045",
+    "test_name": "ViewSet flat-photos",
+    "method": "POST",
+    "url": "/flat-photos/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:37.169886",
+    "test_name": "ViewSet flat-photos",
+    "method": "POST",
+    "url": "/flat-photos/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:37.212823",
+    "test_name": "ViewSet flat-photos",
+    "method": "PUT",
+    "url": "/flat-photos/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:37.255932",
+    "test_name": "ViewSet flat-photos",
+    "method": "PUT",
+    "url": "/flat-photos/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:37.298951",
+    "test_name": "ViewSet flat-photos",
+    "method": "PUT",
+    "url": "/flat-photos/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:37.344256",
+    "test_name": "ViewSet flat-photos",
+    "method": "PUT",
+    "url": "/flat-photos/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:37.387934",
+    "test_name": "ViewSet flat-photos",
+    "method": "PATCH",
+    "url": "/flat-photos/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:37.430975",
+    "test_name": "ViewSet flat-photos",
+    "method": "PATCH",
+    "url": "/flat-photos/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:37.473930",
+    "test_name": "ViewSet flat-photos",
+    "method": "PATCH",
+    "url": "/flat-photos/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:37.517939",
+    "test_name": "ViewSet flat-photos",
+    "method": "PATCH",
+    "url": "/flat-photos/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:37.560995",
+    "test_name": "ViewSet flat-photos",
+    "method": "DELETE",
+    "url": "/flat-photos/1/",
+    "role": "ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:37.606003",
+    "test_name": "ViewSet flat-photos",
+    "method": "DELETE",
+    "url": "/flat-photos/1/",
+    "role": "SUB_ADMIN",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:37.648912",
+    "test_name": "ViewSet flat-photos",
+    "method": "DELETE",
+    "url": "/flat-photos/1/",
+    "role": "MEMBER",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  },
+  {
+    "timestamp": "2025-09-23T13:49:37.692036",
+    "test_name": "ViewSet flat-photos",
+    "method": "DELETE",
+    "url": "/flat-photos/1/",
+    "role": "STAFF",
+    "status_code": 401,
+    "success": false,
+    "message": "Unauthorized"
+  }
+]

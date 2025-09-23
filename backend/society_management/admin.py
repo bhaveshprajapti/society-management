@@ -6,20 +6,20 @@ from .models import *
 @admin.register(User)
 class CustomUserAdmin(UserAdmin):
     """Admin configuration for custom User model"""
-    list_display = ('phone_number', 'email', 'first_name', 'last_name', 'role', 'society', 'is_active')
-    list_filter = ('role', 'is_active', 'society')
+    list_display = ('phone_number', 'email', 'first_name', 'last_name', 'role', 'status', 'society', 'is_active')
+    list_filter = ('role', 'status', 'is_active', 'society')
     search_fields = ('phone_number', 'email', 'first_name', 'last_name')
     ordering = ('phone_number',)
     
     fieldsets = UserAdmin.fieldsets + (
         ('Additional Info', {
-            'fields': ('phone_number', 'profile_picture', 'role', 'society')
+            'fields': ('phone_number', 'profile_picture', 'role', 'society', 'status', 'created_by', 'approved_by')
         }),
     )
     
     add_fieldsets = UserAdmin.add_fieldsets + (
         ('Additional Info', {
-            'fields': ('phone_number', 'email', 'first_name', 'last_name', 'role', 'society')
+            'fields': ('phone_number', 'email', 'first_name', 'last_name', 'role', 'society', 'status')
         }),
     )
 
@@ -120,3 +120,40 @@ class AdBannerAdmin(admin.ModelAdmin):
     list_display = ('title', 'placement_location', 'is_active', 'start_date', 'end_date')
     list_filter = ('placement_location', 'is_active')
     search_fields = ('title',)
+
+
+@admin.register(UserRegistrationRequest)
+class UserRegistrationRequestAdmin(admin.ModelAdmin):
+    list_display = ('first_name', 'last_name', 'phone_number', 'requested_role', 'society', 'status', 'requested_at')
+    list_filter = ('requested_role', 'status', 'society', 'requested_at')
+    search_fields = ('first_name', 'last_name', 'phone_number', 'email')
+    readonly_fields = ('requested_at', 'reviewed_at')
+
+
+@admin.register(Permission)
+class PermissionAdmin(admin.ModelAdmin):
+    list_display = ('name', 'codename', 'description')
+    search_fields = ('name', 'codename')
+
+
+@admin.register(RolePermission)
+class RolePermissionAdmin(admin.ModelAdmin):
+    list_display = ('role', 'permission')
+    list_filter = ('role',)
+    search_fields = ('permission__name',)
+
+
+@admin.register(UserPermission)
+class UserPermissionAdmin(admin.ModelAdmin):
+    list_display = ('user', 'permission', 'granted', 'granted_by', 'granted_at')
+    list_filter = ('granted', 'permission', 'granted_at')
+    search_fields = ('user__first_name', 'user__last_name', 'permission__name')
+
+
+@admin.register(OTPVerification)
+class OTPVerificationAdmin(admin.ModelAdmin):
+    list_display = ('phone_number', 'otp_code', 'purpose', 'is_verified', 'created_at', 'expires_at')
+    list_filter = ('purpose', 'is_verified', 'created_at')
+    search_fields = ('phone_number', 'otp_code')
+    readonly_fields = ('created_at', 'verified_at')
+    ordering = ['-created_at']
